@@ -1,0 +1,51 @@
+[
+  {
+    "day": 1,
+    "title": "10-Minute Focused Play Session",
+    "category": "Play",
+    "description": "Dedicate 10 distraction-free minutes playing with your companion's favorite toy. Put away mobile devices and focus 100% on shared joy.",
+    "benefit": "Releases cardiovascular endorphins and reinforces reciprocal trust."
+  },
+  {
+    "day": 2,
+    "title": "Coat De-Shedding & Paw Balming",
+    "category": "Grooming",
+    "description": "Perform a gentle head-to-tail line brushing. Apply natural beeswax balm or inspect digital paw pads for dryness.",
+    "benefit": "Stimulates micro-circulation in the skin barrier and eliminates loose undercoat."
+  },
+  {
+    "day": 3,
+    "title": "Positive Marker Trick Practice",
+    "category": "Training",
+    "description": "Spend 5 minutes practicing a fun cue (such as 'Spin', 'Paw', or 'Target Touch') using high-value freeze-dried rewards.",
+    "benefit": "Accelerates neuroplasticity and dopamine learning pathways."
+  },
+  {
+    "day": 4,
+    "title": "Enriched Outdoor Scent Walk",
+    "category": "Exercise",
+    "description": "Take a 20-minute walk where your pet dictates the route and is allowed to sniff interesting spots as long as they want.",
+    "benefit": "Mental decompression equivalent to miles of fast running."
+  },
+  {
+    "day": 5,
+    "title": "Brain Puzzle or Frozen Lick Mat",
+    "category": "Cognitive",
+    "description": "Prepare a frozen lick mat with unsalted broth and pumpkin puree, or set up a multi-box treat puzzle in the hallway.",
+    "benefit": "Repetitive licking triggers physiological calming hormones in pets."
+  },
+  {
+    "day": 6,
+    "title": "Head-to-Tail Wellness Review",
+    "category": "Health",
+    "description": "Take 3 minutes to inspect teeth, clear ears, feel joint mobility, and review your pet's current body condition score.",
+    "benefit": "Proactive vigilance catches subtle changes weeks before clinical signs."
+  },
+  {
+    "day": 7,
+    "title": "Special Sanctuary Bonding & Massage",
+    "category": "Bonding",
+    "description": "Conclude your 7-day journey with 15 minutes of slow, circular calming strokes on their shoulders while playing relaxing music.",
+    "benefit": "Solidifies a lifetime partnership of love, security, and mutual devotion."
+  }
+]

@@ -1,0 +1,267 @@
+{
+  "dailyTips": [
+    {
+      "id": "tip-01",
+      "title": "Hydration Balance",
+      "text": "Add a splash of unsalted bone broth or warm water to dry kibble to enhance kidney health and increase daily fluid intake by up to 40%.",
+      "category": "Nutrition",
+      "author": "Dr. Sarah Jenkins"
+    },
+    {
+      "id": "tip-02",
+      "title": "The 2-Second Nail Test",
+      "text": "When clipping nails, hold the clipper perpendicular to the claw. If you see a small grey or pink dot in the center of the cross-section, stop immediately — that is the edge of the sensitive quick.",
+      "category": "Grooming",
+      "author": "Dr. Marcus Vance"
+    },
+    {
+      "id": "tip-03",
+      "title": "Positive Marker Timing",
+      "text": "Always mark desired behavior within 0.8 seconds using a clicker or crisp 'Yes!' before presenting the treat. Clear timing accelerates learning by 3x.",
+      "category": "Training",
+      "author": "FurEver Academy"
+    },
+    {
+      "id": "tip-04",
+      "title": "Enzymatic Dental Routine",
+      "text": "Enzymes in specialized pet toothpaste continue breaking down tartar for up to 6 hours after brushing without requiring rinsing.",
+      "category": "Health",
+      "author": "Dr. David Chen"
+    },
+    {
+      "id": "tip-05",
+      "title": "Microclimate Temperature Check",
+      "text": "Before walking on summer asphalt, place the back of your hand on the pavement for 7 seconds. If it feels too hot for you, it will burn your dog's sensitive paw pads.",
+      "category": "Safety",
+      "author": "FurEver Emergency Team"
+    }
+  ],
+  "feeding": [
+    {
+      "id": "feed-puppy",
+      "stage": "Puppies (2 – 12 Months)",
+      "badge": "Growth & Brain Development",
+      "overview": "Rapid skeletal development and high metabolic turnover require nutrient-dense meals rich in DHA, calcium, and optimal phosphorus ratios.",
+      "mealsPerDay": "3 – 4 structured meals daily",
+      "portionGuide": "25g – 40g per kg of projected adult weight",
+      "keyNutrients": [
+        "DHA Omega-3 from marine sources for cognitive and retinal growth",
+        "30-34% highly digestible biological value animal protein",
+        "Balanced Calcium:Phosphorus ratio (1.2:1) to prevent orthopedic malformations"
+      ],
+      "proTips": "Avoid free-feeding. Establish a 15-minute meal window to cultivate disciplined eating habits and predictable potty intervals.",
+      "warning": "Never feed adult high-calcium formulas to large-breed puppies as excess calcium can induce hypertrophic osteodystrophy."
+    },
+    {
+      "id": "feed-adult-dog",
+      "stage": "Adult Dogs (1 – 7 Years)",
+      "badge": "Lean Muscle & Metabolic Maintenance",
+      "overview": "Focus on sustaining ideal Body Condition Score (BCS 4-5/9), preserving joint cartilage, and preventing metabolic inflammation.",
+      "mealsPerDay": "2 equal portions (Morning & Evening)",
+      "portionGuide": "20g – 25g per kg of current body weight (adjusted for activity)",
+      "keyNutrients": [
+        "Moderate dietary fat (12-16%) for steady clean energy",
+        "Glucosamine & chondroitin sulfate for joint cushion support",
+        "Soluble and insoluble fiber blend for prebiotic gut microflora"
+      ],
+      "proTips": "Calculate daily caloric allowance based on Resting Energy Requirement: RER = 70 * (weight in kg)^0.75.",
+      "warning": "Account for treat calories! Treats and chews should never exceed 10% of total daily caloric intake."
+    },
+    {
+      "id": "feed-kitten",
+      "stage": "Kittens (0 – 12 Months)",
+      "badge": "Obligate Carnivore Foundation",
+      "overview": "Kittens require nearly triple the energy density of adult cats per ounce of body weight, with high essential amino acid demands.",
+      "mealsPerDay": "3 – 5 small meals daily or controlled wet-food portions",
+      "portionGuide": "60 – 90 kcal per 500g body weight",
+      "keyNutrients": [
+        "Taurine (minimum 0.2%) essential for feline cardiomyopathy prevention",
+        "Arginine, Arachidonic acid, and preformed Vitamin A",
+        "High moisture wet food (75-80% water content) for kidney longevity"
+      ],
+      "proTips": "Introduce multiple textures (pâté, shreds, broth) before 6 months of age to avoid lifelong neophobia (food pickiness).",
+      "warning": "Never transition a kitten to an exclusively dry kibble diet without abundant circulating water sources."
+    },
+    {
+      "id": "feed-adult-cat",
+      "stage": "Adult Cats (1 – 8 Years)",
+      "badge": "Urinary Tract & Hydration Priority",
+      "overview": "Felines have a naturally low thirst drive and thrive on moisture-rich, protein-centric nutrition with strict urinary pH regulation.",
+      "mealsPerDay": "2 – 3 small moisture-rich portions",
+      "portionGuide": "180 – 250 kcal total per day for an average 4kg indoor cat",
+      "keyNutrients": [
+        "High biological animal protein (35-45% on dry matter basis)",
+        "Targeted magnesium and phosphorus controls for struvite prevention",
+        "Omega-3 fatty acids for anti-inflammatory renal support"
+      ],
+      "proTips": "Serve wet food at room temperature or slightly warmed to 37°C (mimicking natural prey temperature) for optimal palatability.",
+      "warning": "Avoid carbohydrate-heavy dry foods that elevate urinary pH and increase crystallization risks."
+    }
+  ],
+  "grooming": [
+    {
+      "id": "groom-brushing",
+      "title": "Brushing & Undercoat De-Shedding",
+      "icon": "Brush",
+      "frequency": "2 – 4 times weekly depending on coat type",
+      "videoPlaceholder": {
+        "title": "Mastering the Gentle Slicker & Undercoat Rake Technique",
+        "duration": "4 min 15 sec",
+        "thumbnail": "https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=800&q=80"
+      },
+      "steps": [
+        "Part the coat down to the dermis in horizontal layers using a line-combing method.",
+        "Use a flexible pin slicker brush in gentle, rhythmic strokes away from the skin.",
+        "Follow with a stainless steel greyhound comb to ensure zero hidden matting in armpits and groin."
+      ],
+      "toolsNeeded": ["Flexible slicker brush", "Undercoat rake", "Stainless steel finishing comb"]
+    },
+    {
+      "id": "groom-bathing",
+      "title": "Therapeutic Bathing & Hydro-Massage",
+      "icon": "Droplets",
+      "frequency": "Every 4 – 6 weeks or as needed",
+      "videoPlaceholder": {
+        "title": "Stress-Free Bathing Protocol with Hypoallergenic Oatmeal",
+        "duration": "5 min 40 sec",
+        "thumbnail": "https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=800&q=80"
+      },
+      "steps": [
+        "Place non-slip rubber matting in the tub to guarantee solid footing and eliminate anxiety.",
+        "Adjust water to lukewarm (approx 36°C) and dilute botanical shampoo 5:1 for easy lathering.",
+        "Lather from neck backwards; protect inner ear canals with sterile cotton balls.",
+        "Rinse thoroughly for at least 3 minutes until run-off water is completely crystal clear."
+      ],
+      "toolsNeeded": ["Non-slip tub mat", "Dilution squeeze bottle", "Microfiber absorption towels", "Ear protection cotton"]
+    },
+    {
+      "id": "groom-nails",
+      "title": "Precision Claw & Quick Care",
+      "icon": "Scissors",
+      "frequency": "Every 2 – 3 weeks",
+      "videoPlaceholder": {
+        "title": "Safe Guillotine & Diamond Grinder Demonstration",
+        "duration": "3 min 50 sec",
+        "thumbnail": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=800&q=80"
+      },
+      "steps": [
+        "Gently press the digital paw pad to extend the claw into full visibility.",
+        "Identify the quick (pink blood vessel). If nails are black, clip in 1mm micro-increments.",
+        "Hold the clipper at a 45-degree angle to the natural bottom curve of the nail.",
+        "Smooth the final tip using a quiet diamond rotational grinder."
+      ],
+      "toolsNeeded": ["Stainless steel clipper", "Rotary nail grinder", "Styptic powder (QuickStop) for safety"]
+    },
+    {
+      "id": "groom-coat",
+      "title": "Skin Barrier & Coat Conditioning",
+      "icon": "Sparkles",
+      "frequency": "Daily inspection & weekly conditioning",
+      "videoPlaceholder": {
+        "title": "Leave-in Ceramide Sprays and Paw Balm Application",
+        "duration": "4 min 05 sec",
+        "thumbnail": "https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?auto=format&fit=crop&w=800&q=80"
+      },
+      "steps": [
+        "Inspect skin for hotspots, seasonal allergen flaking, and tick vectors during daily petting.",
+        "Apply leave-in ceramide conditioning mist to repel environmental pollens and static.",
+        "Massage organic beeswax paw balm into dry carpal and metacarpal pads before sleep."
+      ],
+      "toolsNeeded": ["Ceramide conditioning spray", "Organic beeswax paw balm", "Flea/tick inspection comb"]
+    }
+  ],
+  "health": [
+    {
+      "id": "health-oral",
+      "category": "Oral & Dental Hygiene",
+      "importance": "Critical — 80% of pets over age 3 show signs of periodontal disease",
+      "summary": "Untreated dental bacteremia spreads to vital filtration organs, particularly kidneys and cardiac valves.",
+      "keyActions": [
+        "Daily brushing with enzymatic meat-flavored toothpaste (never human fluoride paste)",
+        "Annual veterinary conscious or sedated ultrasonic subgingival cleaning",
+        "VOHC (Veterinary Oral Health Council) approved dental treats and water additives"
+      ]
+    },
+    {
+      "id": "health-weight",
+      "category": "Weight Management & Longevity",
+      "importance": "Maintaining ideal body condition extends lifespan by up to 2.5 years",
+      "summary": "Excess adipose tissue acts as an active endocrine organ secreting continuous inflammatory cytokines.",
+      "keyActions": [
+        "Rib check: Ribs should be easily felt under a thin layer of fat without pressing hard",
+        "Hourglass waist: Clear waist taper visible when looking down from above",
+        "Measure all meals with a digital gram scale rather than imprecise measuring cups"
+      ]
+    },
+    {
+      "id": "health-conditions",
+      "category": "Common Conditions & Early Warning Signs",
+      "importance": "Early diagnostic intervention cuts treatment complexity and cost by 60%",
+      "summary": "Subtle changes in daily habits often precede clinical manifestations.",
+      "keyActions": [
+        "Lethargy or hiding behavior lasting longer than 24 hours",
+        "Changes in water bowl consumption (polydipsia) or urination frequency",
+        "Unexplained coughing, head shaking, or asymmetry in gait and stairs climbing"
+      ]
+    },
+    {
+      "id": "health-preventive",
+      "category": "Preventive Care & Vaccine Protocols",
+      "importance": "Preventative immunity shields against fatal communicable pathogens",
+      "summary": "Core vaccines paired with year-round broad-spectrum vector prophylaxis protect your companion.",
+      "keyActions": [
+        "Canine Core: Rabies, Canine Parvovirus, Distemper, Adenovirus (DHPP)",
+        "Feline Core: Rabies, Feline Panleukopenia, Calicivirus, Rhinotracheitis (FVRCP)",
+        "Monthly heartworm and intestinal parasite prevention tailored to local vectors"
+      ]
+    }
+  ],
+  "training": [
+    {
+      "id": "train-commands",
+      "category": "Basic Core Commands",
+      "title": "The Safety Foundations: Sit, Down, Stay, & Emergency Recall",
+      "timeToMaster": "2 – 3 weeks with 5-minute micro-sessions",
+      "method": [
+        "Use high-value smelly treats (freeze-dried liver or cheese)",
+        "Lure gently over the nose backwards into a seated posture without pushing the rump",
+        "Mark the exact split-second the rear touches the floor with 'YES!' and deliver the reward",
+        "Fade the physical lure quickly into a crisp subtle hand signal"
+      ]
+    },
+    {
+      "id": "train-positive",
+      "category": "Positive Reinforcement",
+      "title": "Reward Mechanics & Dopamine Loop Conditioning",
+      "timeToMaster": "Continuous lifestyle integration",
+      "method": [
+        "Reward what you want repeated; completely ignore or redirect what you want extinguished",
+        "Use variable reward schedules once a behavior is 85% established to build rock-solid reliability",
+        "Never use physical reprimands, yelling, or intimidation which erode trust and increase fear aggression"
+      ]
+    },
+    {
+      "id": "train-house",
+      "category": "House & Crate Training",
+      "title": "Crate Sanctuary & Predictable Elimination Schedules",
+      "timeToMaster": "1 – 4 weeks depending on age",
+      "method": [
+        "Take puppies outside immediately upon waking, 10 minutes after meals, and after active play",
+        "Lead directly to the designated relief zone and stand neutral until successful",
+        "Praise calmly with a jackpot treat immediately upon completion before walking back inside",
+        "Thoroughly clean any indoor accidents with enzymatic bio-cleaners to eradicate scent markers"
+      ]
+    },
+    {
+      "id": "train-behaviour",
+      "category": "Behaviour Guidance & Desensitization",
+      "title": "Subthreshold Counter-Conditioning for Separation & Sound Reactivity",
+      "timeToMaster": "4 – 8 weeks",
+      "method": [
+        "Identify the trigger distance where your pet notices the stimulus without entering panic mode",
+        "Pair the distant trigger (e.g., vacuum sound, doorbell, other dogs) with high-value continuous treats",
+        "Gradually decrease distance over weeks as positive emotional association replaces fear"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+[
+  {
+    "id": "adopt-01",
+    "name": "Oliver",
+    "type": "Dog",
+    "breed": "Border Collie & Australian Shepherd Mix",
+    "age": "1.5 Years",
+    "gender": "Male",
+    "size": "Medium (22 kg)",
+    "location": "Metro Humane Sanctuary, East Wing",
+    "status": "Available for Adoption",
+    "image": "https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "An affectionate, quick-witted canine companion who loves agility toys, trail hikes, and gentle evening snuggles.",
+    "story": "Oliver was rescued during a mountain trail evacuation. Despite his early adventure, he has blossomed into a courteous, highly trainable companion with an eager-to-please soul.",
+    "attributes": {
+      "Good with Dogs": true,
+      "Good with Cats": true,
+      "Good with Children": true,
+      "House Trained": true,
+      "Energy Level": "High",
+      "Spayed / Neutered": true
+    },
+    "healthStatus": "Fully vaccinated, microchipped, dewormed, heartworm negative."
+  },
+  {
+    "id": "adopt-02",
+    "name": "Cleo & Bella (Bonded Pair)",
+    "type": "Cat",
+    "breed": "Domestic Longhair / Ragdoll Mix",
+    "age": "2 Years",
+    "gender": "Female",
+    "size": "Small (3.8 kg each)",
+    "location": "Haven Feline Refuge, Room 4B",
+    "status": "Available for Adoption",
+    "image": "https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "Two inseparable sisters with cashmere-soft coats and gentle purrs that melt any stress away.",
+    "story": "Cleo and Bella were found sheltering together under a heritage greenhouse. They look out for one another and seek a peaceful forever home where they can share a sunbeam.",
+    "attributes": {
+      "Good with Dogs": true,
+      "Good with Cats": true,
+      "Good with Children": true,
+      "House Trained": true,
+      "Energy Level": "Low-Moderate",
+      "Spayed / Neutered": true
+    },
+    "healthStatus": "Fully vaccinated, FeLV/FIV clear, microchipped, recent dental cleaning."
+  },
+  {
+    "id": "adopt-03",
+    "name": "Theodore (Teddy)",
+    "type": "Rabbit",
+    "breed": "English Angora / Lionhead",
+    "age": "1 Year",
+    "gender": "Male",
+    "size": "Small (2.1 kg)",
+    "location": "Clover Haven Small Animal Rescue",
+    "status": "Available for Adoption",
+    "image": "https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "A fluffy, sociable gentleman who loves fresh dill, gentle ear strokes, and free-roam exploring.",
+    "story": "Surrendered by an owner moving abroad, Teddy is litter-trained, calm around calm housemates, and loves resting on soft rugs while listening to soft acoustic music.",
+    "attributes": {
+      "Good with Dogs": false,
+      "Good with Cats": true,
+      "Good with Children": true,
+      "House Trained": true,
+      "Energy Level": "Moderate",
+      "Spayed / Neutered": true
+    },
+    "healthStatus": "RHDV2 vaccinated, healthy dental incisors, neutered."
+  },
+  {
+    "id": "adopt-04",
+    "name": "Jasper",
+    "type": "Dog",
+    "breed": "Siberian Husky & Samoyed",
+    "age": "3 Years",
+    "gender": "Male",
+    "size": "Large (28 kg)",
+    "location": "North Pines Rescue Haven",
+    "status": "Pending Meet & Greet",
+    "image": "https://images.unsplash.com/photo-1605568427561-40dd23c2acea?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1605568427561-40dd23c2acea?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "Majestic ice-blue eyes with a soulful demeanor. Loves winter runs and has mastered loose-leash walking.",
+    "story": "Jasper was rescued from a closing rural kennel. He has completed our 8-week Canine Good Citizen manners training with flying colors.",
+    "attributes": {
+      "Good with Dogs": true,
+      "Good with Cats": false,
+      "Good with Children": true,
+      "House Trained": true,
+      "Energy Level": "High",
+      "Spayed / Neutered": true
+    },
+    "healthStatus": "Fully vaccinated, orthopedic assessment passed, microchipped."
+  },
+  {
+    "id": "adopt-05",
+    "name": "Mimi",
+    "type": "Cat",
+    "breed": "Scottish Fold & Domestic Short Hair",
+    "age": "4 Years",
+    "gender": "Female",
+    "size": "Small (3.5 kg)",
+    "location": "Haven Feline Refuge, Room 2A",
+    "status": "Available for Adoption",
+    "image": "https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "An owl-faced sweetheart who perches next to your laptop while you work and greets you at the front door.",
+    "story": "Mimi was lovingly raised by an elderly owner and is looking for a quiet sanctuary home with lots of windows and cozy blankets.",
+    "attributes": {
+      "Good with Dogs": true,
+      "Good with Cats": true,
+      "Good with Children": true,
+      "House Trained": true,
+      "Energy Level": "Low",
+      "Spayed / Neutered": true
+    },
+    "healthStatus": "Up to date on all core feline shots, dental check clean, microchipped."
+  },
+  {
+    "id": "adopt-06",
+    "name": "Hazel & Pip",
+    "type": "Other",
+    "breed": "Abyssinian Guinea Pigs",
+    "age": "8 Months",
+    "gender": "Female",
+    "size": "Extra Small (850g)",
+    "location": "Clover Haven Small Animal Rescue",
+    "status": "Available for Adoption",
+    "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "Cheerful vocal duo that 'wheeks' enthusiastically when fresh bell peppers and romaine lettuce are nearby.",
+    "story": "Rescued as gentle baby piglets from an overburdened hobbyist. They are bonded forever and bring endless joy with their curious popcorn hops.",
+    "attributes": {
+      "Good with Dogs": false,
+      "Good with Cats": false,
+      "Good with Children": true,
+      "House Trained": true,
+      "Energy Level": "Moderate",
+      "Spayed / Neutered": false
+    },
+    "healthStatus": "Parasite checked, vitamin C supplemented, fully health screened."
+  }
+]

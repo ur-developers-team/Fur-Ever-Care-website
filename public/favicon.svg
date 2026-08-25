@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Outer smooth circular luxury badge -->
+  <rect width="100" height="100" rx="28" fill="#0A0A0A" />
+  
+  <!-- Subtle inner perimeter line -->
+  <rect x="3" y="3" width="94" height="94" rx="25" stroke="#262626" stroke-width="1.5" />
+  
+  <!-- Forever Infinity Heart Intersecting Path -->
+  <path d="M50 34 C42 22, 24 24, 24 38 C24 50, 36 60, 50 72 C64 60, 76 50, 76 38 C76 24, 58 22, 50 34 Z" 
+        stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.95" />
+  
+  <!-- Main Central Paw Pad formed as soft heart -->
+  <path d="M50 46 C45 42, 38 46, 39 52 C40 57, 50 64, 50 64 C50 64, 60 57, 61 52 C62 46, 55 42, 50 46 Z" 
+        fill="#FFFFFF" />
+  
+  <!-- Paw Toe Pads with Infinity Rhythm -->
+  <circle cx="34" cy="38" r="4.5" fill="#FFFFFF" />
+  <circle cx="44" cy="31" r="5" fill="#FFFFFF" />
+  <circle cx="56" cy="31" r="5" fill="#FFFFFF" />
+  <circle cx="66" cy="38" r="4.5" fill="#FFFFFF" />
+</svg>

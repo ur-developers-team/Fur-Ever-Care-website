@@ -1,0 +1,98 @@
+[
+  {
+    "id": "med-001",
+    "petId": "pet-01",
+    "petName": "Buddy",
+    "species": "Dog (Golden Retriever)",
+    "visitDate": "14 Aug 2026",
+    "attendingVet": "Dr. Sarah Jenkins, DVM",
+    "clinic": "FurEver Central Hospital & Surgical Suite",
+    "condition": "Annual Comprehensive Wellness & Dental Assessment",
+    "vitals": {
+      "weight": "31.5 kg",
+      "temperature": "38.4 °C (Normal)",
+      "heartRate": "78 bpm (Regular rhythm)",
+      "respiration": "20 bpm"
+    },
+    "diagnosis": "Excellent systemic health. Mild grade-1 tartar accumulation on upper right premolars; no gingival recession.",
+    "treatment": "Ultrasonic scaling and enzymatic polish performed under mild sedation. Booster leptospirosis vaccine administered subcutaneous.",
+    "vetNotes": "Patient responded exceptionally well. Coat is in pristine condition with balanced sebum. Recommended continuing omega-3 krill oil supplementation and enzymatic water additive daily.",
+    "prescriptions": [
+      {
+        "medication": "FurEver Enzymatic Dental Foam",
+        "dosage": "1 pump daily along gum line",
+        "duration": "Continuous preventive care"
+      }
+    ],
+    "followUpDate": "14 Feb 2027"
+  },
+  {
+    "id": "med-002",
+    "petId": "pet-02",
+    "petName": "Luna",
+    "species": "Cat (British Shorthair)",
+    "visitDate": "02 Jul 2026",
+    "attendingVet": "Dr. Sarah Jenkins, DVM",
+    "clinic": "FurEver Central Hospital & Surgical Suite",
+    "condition": "Routine Semi-Annual Feline Blood Panel & Eye Check",
+    "vitals": {
+      "weight": "4.2 kg",
+      "temperature": "38.2 °C (Normal)",
+      "heartRate": "160 bpm (Normal calm feline)",
+      "respiration": "26 bpm"
+    },
+    "diagnosis": "Clear corneas, normal retinal vascularity. Complete Blood Count (CBC) and Renal/Hepatic profile within ideal baseline parameters.",
+    "treatment": "Topical parasite preventative applied (Broadline feline). FeLV/FIV rapid antibody panel negative.",
+    "vetNotes": "Luna remained calm throughout the Fear-Free examination protocol. Musculoskeletal exam showed zero spinal or patellar discomfort.",
+    "prescriptions": [],
+    "followUpDate": "02 Jan 2027"
+  },
+  {
+    "id": "med-003",
+    "petId": "pet-03",
+    "petName": "Milo",
+    "species": "Dog (French Bulldog)",
+    "visitDate": "20 May 2026",
+    "attendingVet": "Dr. Marcus Vance, MRCVS",
+    "clinic": "FurEver Northside Physical Rehabilitation Center",
+    "condition": "Bilateral Stenotic Nares Check & Right Stifle Evaluation",
+    "vitals": {
+      "weight": "12.8 kg",
+      "temperature": "38.6 °C",
+      "heartRate": "92 bpm",
+      "respiration": "28 bpm"
+    },
+    "diagnosis": "Mild brachycephalic airway resistance during intense exertion; grade 1 medial patellar luxation on right hind leg (asymptomatic).",
+    "treatment": "Targeted laser therapy on stifle joint. Weight management dietary regimen advised to prevent knee strain.",
+    "vetNotes": "Maintain ideal body condition score (BCS 4/9). Harness use exclusively; avoid neck collars. Recheck in 6 months or if limping manifests.",
+    "prescriptions": [
+      {
+        "medication": "Glucosamine + Chondroitin Joint Chews",
+        "dosage": "1 chew with morning meal",
+        "duration": "90 days supply"
+      }
+    ],
+    "followUpDate": "20 Nov 2026"
+  },
+  {
+    "id": "med-004",
+    "petId": "pet-04",
+    "petName": "Barnaby",
+    "species": "Rabbit (Holland Lop)",
+    "visitDate": "18 Jun 2026",
+    "attendingVet": "Dr. Elena Rostova, DVM, Ph.D.",
+    "clinic": "FurEver Exotic & Small Companion Sanctuary Care",
+    "condition": "Incisor & Molar Growth Pattern Examination",
+    "vitals": {
+      "weight": "1.7 kg",
+      "temperature": "39.1 °C",
+      "heartRate": "220 bpm",
+      "respiration": "50 bpm"
+    },
+    "diagnosis": "Normal molar wear pattern with high Timothy hay intake. No sharp spur formations.",
+    "treatment": "Nail trimming and gentle ear canal clearing.",
+    "vetNotes": "Gastrointestinal motility is robust. 85% diet must remain 1st-cut Timothy hay. Hydration levels optimal.",
+    "prescriptions": [],
+    "followUpDate": "18 Dec 2026"
+  }
+]

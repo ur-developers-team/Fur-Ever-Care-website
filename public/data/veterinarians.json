@@ -1,0 +1,86 @@
+[
+  {
+    "id": "vet-01",
+    "name": "Dr. Sarah Jenkins, DVM",
+    "title": "Lead Veterinary Surgeon & Internal Medicine Specialist",
+    "specialization": "Surgery & Feline Medicine",
+    "experience": "14 Years Experience",
+    "rating": 4.98,
+    "reviewCount": 312,
+    "phone": "+1 (800) 555-4389",
+    "email": "dr.jenkins@furevercare.org",
+    "clinic": "FurEver Central Hospital & Surgical Suite",
+    "location": "Metropolitan Medical Arts Pavilion, Suite 400",
+    "avatar": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80",
+    "bio": "Graduate of Cornell University College of Veterinary Medicine. Dr. Jenkins specializes in minimally invasive laparoscopic surgery, complex soft-tissue reconstruction, and compassionate feline oncology.",
+    "certifications": [
+      "Board Certified Veterinary Surgeon (ACVS)",
+      "Fear-Free Certified Elite Practitioner",
+      "Member, International Society of Feline Medicine (ISFM)"
+    ],
+    "consultationFee": "$75.00"
+  },
+  {
+    "id": "vet-02",
+    "name": "Dr. Marcus Vance, MRCVS",
+    "title": "Director of Canine Wellness & Orthopedics",
+    "specialization": "Canine Orthopedics & Sports Medicine",
+    "experience": "11 Years Experience",
+    "rating": 4.95,
+    "reviewCount": 248,
+    "phone": "+1 (800) 555-8921",
+    "email": "dr.vance@furevercare.org",
+    "clinic": "FurEver Northside Physical Rehabilitation Center",
+    "location": "Northside Bio-Parkway, Building B",
+    "avatar": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80",
+    "bio": "Royal Veterinary College alumnus. Dr. Vance has dedicated over a decade to canine athletic injury rehabilitation, hip dysplasia conservative management, and cutting-edge stem cell therapies.",
+    "certifications": [
+      "Certified Canine Rehabilitation Practitioner (CCRP)",
+      "AOVET Member in Advanced Orthopedics",
+      "Certified Veterinary Acupuncturist (CVA)"
+    ],
+    "consultationFee": "$80.00"
+  },
+  {
+    "id": "vet-03",
+    "name": "Dr. Elena Rostova, DVM, Ph.D.",
+    "title": "Avian & Exotic Animal Medicine Chief",
+    "specialization": "Exotic Pets, Avian & Rabbits",
+    "experience": "9 Years Experience",
+    "rating": 4.92,
+    "reviewCount": 184,
+    "phone": "+1 (800) 555-6672",
+    "email": "dr.rostova@furevercare.org",
+    "clinic": "FurEver Exotic & Small Companion Sanctuary Care",
+    "location": "West End Ecological Plaza, Suite 102",
+    "avatar": "https://images.unsplash.com/photo-1594824813533-4506e390e8d2?auto=format&fit=crop&w=800&q=80",
+    "bio": "Pioneering researcher in exotic mammal dentistry and avian respiratory care. Dr. Rostova provides dedicated specialized care for rabbits, ferrets, reptiles, guinea pigs, and rare birds.",
+    "certifications": [
+      "Association of Exotic Mammal Veterinarians (AEMV)",
+      "Association of Avian Veterinarians (AAV)",
+      "Diplomate ABVP (Exotic Companion Mammal)"
+    ],
+    "consultationFee": "$70.00"
+  },
+  {
+    "id": "vet-04",
+    "name": "Dr. David Chen, DVM",
+    "title": "Senior Emergency & Critical Care Clinician",
+    "specialization": "Emergency Trauma & Toxicology",
+    "experience": "12 Years Experience",
+    "rating": 4.99,
+    "reviewCount": 420,
+    "phone": "+1 (800) 555-9911",
+    "email": "dr.chen@furevercare.org",
+    "clinic": "FurEver 24/7 Emergency & Critical Response Center",
+    "location": "Downtown Central Emergency Hub",
+    "avatar": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=800&q=80",
+    "bio": "Specialized in emergency triage, toxicological interventions, hemodynamic stabilization, and critical ICU life support. Available for rapid consults and urgent stabilization.",
+    "certifications": [
+      "Veterinary Emergency & Critical Care Society (VECCS)",
+      "Advanced Trauma Life Support (ATLS-V)",
+      "Certified Veterinary CPR Specialist"
+    ],
+    "consultationFee": "$95.00"
+  }
+]

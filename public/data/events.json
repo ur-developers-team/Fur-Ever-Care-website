@@ -1,0 +1,54 @@
+[
+  {
+    "id": "evt-01",
+    "title": "Grand Autumn Shelter Adoption Gala & Matchmaking",
+    "category": "Adoption Drive",
+    "date": "Saturday, Sep 12, 2026",
+    "time": "10:00 AM – 04:00 PM",
+    "location": "Riverside Botanical Gardens Pavilion",
+    "image": "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=800&q=80",
+    "description": "Meet over 40 rescued dogs, cats, and rabbits in a relaxed open-air setting. Includes complimentary behavioral assessments and starter adoption kits.",
+    "spotsLeft": 24,
+    "admission": "Free Admission (Donations Welcome)",
+    "tags": ["Dogs", "Cats", "Family Friendly", "Live Q&A"]
+  },
+  {
+    "id": "evt-02",
+    "title": "Community Free Rabies & Microchip Wellness Camp",
+    "category": "Vaccination Camp",
+    "date": "Sunday, Sep 20, 2026",
+    "time": "08:30 AM – 01:00 PM",
+    "location": "FurEver Central Hospital Forecourt",
+    "image": "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=800&q=80",
+    "description": "Subsidized core vaccines (Rabies, DHPP, FVRCP) and free lifetime microchip registration for local rescue pets and family companions.",
+    "spotsLeft": 60,
+    "admission": "Subsidized / Free for Rescue Adoptees",
+    "tags": ["Vaccines", "Microchip", "Health Check"]
+  },
+  {
+    "id": "evt-03",
+    "title": "Senior Companion Mobility & Arthritis Seminar",
+    "category": "Pet Wellness Event",
+    "date": "Thursday, Oct 01, 2026",
+    "time": "06:30 PM – 08:00 PM",
+    "location": "FurEver Northside Rehabilitation Hall & Live Stream",
+    "image": "https://images.unsplash.com/photo-1534361960057-19889db9621e?auto=format&fit=crop&w=800&q=80",
+    "description": "Led by Dr. Marcus Vance. Discover home physical therapy techniques, ergonomic bedding layouts, and the latest in laser and supplement therapies.",
+    "spotsLeft": 18,
+    "admission": "Free with RSVP",
+    "tags": ["Senior Pets", "Physical Therapy", "Veterinary Lecture"]
+  },
+  {
+    "id": "evt-04",
+    "title": "Paws in the Park Charity 5K Walk & Costume Parade",
+    "category": "Community Activity",
+    "date": "Saturday, Oct 17, 2026",
+    "time": "09:00 AM – 01:00 PM",
+    "location": "Highland Oak Woodland Reserve",
+    "image": "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=800&q=80",
+    "description": "A festive community walk supporting medical emergency funds for shelter strays. Features agility obstacle courses, treat tasting booths, and prizes.",
+    "spotsLeft": 110,
+    "admission": "$15 Participant Donation (Includes Bandana & Goodie Bag)",
+    "tags": ["Charity", "5K Walk", "Costume Contest"]
+  }
+]

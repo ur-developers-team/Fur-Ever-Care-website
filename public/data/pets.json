@@ -1,0 +1,74 @@
+[
+  {
+    "id": "pet-01",
+    "name": "Buddy",
+    "species": "Dog",
+    "breed": "Golden Retriever",
+    "age": "3 Years",
+    "gender": "Male",
+    "weight": "31.5 kg",
+    "microchip": "985-141-002-891",
+    "vaccination": "Up to Date (DHPP, Rabies, Bordetella)",
+    "lastCheckup": "14 Aug 2026",
+    "nextVaccineDate": "12 Sep 2026",
+    "wellnessScore": 94,
+    "avatar": "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=800&q=80",
+    "metrics": {
+      "nutrition": 96,
+      "preventiveCare": 92,
+      "activity": 90,
+      "dental": 98
+    },
+    "allergies": ["Grain (mild)", "Chicken feathers"],
+    "personality": ["Affectionate", "Energetic", "Gentle with kids"],
+    "diet": "2.5 cups Royal Canin Golden Adult / day (split 2 meals)"
+  },
+  {
+    "id": "pet-02",
+    "name": "Luna",
+    "species": "Cat",
+    "breed": "British Shorthair",
+    "age": "2 Years",
+    "gender": "Female",
+    "weight": "4.2 kg",
+    "microchip": "985-141-003-442",
+    "vaccination": "Up to Date (FVRCP, FeLV, Rabies)",
+    "lastCheckup": "02 Jul 2026",
+    "nextVaccineDate": "15 Oct 2026",
+    "wellnessScore": 91,
+    "avatar": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80",
+    "metrics": {
+      "nutrition": 94,
+      "preventiveCare": 90,
+      "activity": 88,
+      "dental": 92
+    },
+    "allergies": ["None reported"],
+    "personality": ["Calm", "Curious", "Loves sunbathing"],
+    "diet": "75g Hill's Science Diet Indoor Adult / day"
+  },
+  {
+    "id": "pet-03",
+    "name": "Milo",
+    "species": "Dog",
+    "breed": "French Bulldog",
+    "age": "4 Years",
+    "gender": "Male",
+    "weight": "12.8 kg",
+    "microchip": "985-141-007-119",
+    "vaccination": "Up to Date (Core Vaccines, Leptospirosis)",
+    "lastCheckup": "20 May 2026",
+    "nextVaccineDate": "20 Nov 2026",
+    "wellnessScore": 88,
+    "avatar": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=800&q=80",
+    "metrics": {
+      "nutrition": 85,
+      "preventiveCare": 90,
+      "activity": 84,
+      "dental": 93
+    },
+    "allergies": ["Beef", "Dairy"],
+    "personality": ["Playful", "Loyal", "Snore champion"],
+    "diet": "1.5 cups Purina Pro Plan Sensitive Skin & Stomach"
+  }
+]

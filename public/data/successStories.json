@@ -1,0 +1,35 @@
+[
+  {
+    "id": "story-01",
+    "petName": "Biscotti (formerly Rusty)",
+    "petType": "Rescue Golden Mix",
+    "adoptionDate": "March 2026",
+    "image": "https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&w=800&q=80",
+    "family": "The Thornton Family (Seattle, WA)",
+    "quote": "Biscotti healed a quiet house and gave our twin daughters their first best friend.",
+    "story": "Found malnourished along a county bypass road, Biscotti spent 4 months under FurEver's rehabilitation protocol gaining 8 kilograms and learning gentle manners. Today, he is a certified therapy dog visiting pediatric wards every Tuesday.",
+    "tags": ["Therapy Dog", "Transformational Recovery", "Family Companion"]
+  },
+  {
+    "id": "story-02",
+    "petName": "Penelope",
+    "petType": "Scottish Fold / Tabby",
+    "adoptionDate": "January 2026",
+    "image": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=800&q=80",
+    "family": "Elena & Julian M.",
+    "quote": "We thought we were adopting Penelope, but she truly rescued us after a difficult winter.",
+    "story": "Surrendered after an eviction, Penelope was timid and hid under blankets for weeks. With gentle patience, she now sleeps curled across our pillows every single night and greets every dinner guest with purring chirps.",
+    "tags": ["Feline Rescue", "Gentle Soul", "Apartment Living"]
+  },
+  {
+    "id": "story-03",
+    "petName": "Captain Barnacles & Archie",
+    "petType": "Bonded Senior Beagles",
+    "adoptionDate": "November 2025",
+    "image": "https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?auto=format&fit=crop&w=800&q=80",
+    "family": "Arthur Henderson (Retired Marine Botanist)",
+    "quote": "Senior dogs possess an unmatched gratitude. Morning garden walks with these two gentlemen are the highlight of my retirement.",
+    "story": "At 9 and 10 years old, these inseparable hounds were overlooked for 11 months in standard shelters. FurEver's Senior Companion Match program paired them with Arthur, who built them custom garden ramps and heated orthopedic beds.",
+    "tags": ["Senior Rescue", "Bonded Pair", "Forever Comfort"]
+  }
+]

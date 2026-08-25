@@ -1,0 +1,96 @@
+[
+  {
+    "id": "apt-101",
+    "vetId": "vet-01",
+    "date": "Tomorrow, 09:00 AM",
+    "time": "09:00 AM",
+    "type": "Wellness & Preventive Exam",
+    "status": "Available",
+    "room": "Exam Suite 1"
+  },
+  {
+    "id": "apt-102",
+    "vetId": "vet-01",
+    "date": "Tomorrow, 10:30 AM",
+    "time": "10:30 AM",
+    "type": "Dental Assessment & Scaling",
+    "status": "Booked",
+    "patient": "Max (Shih Tzu)",
+    "room": "Dental Suite"
+  },
+  {
+    "id": "apt-103",
+    "vetId": "vet-01",
+    "date": "Tomorrow, 02:00 PM",
+    "time": "02:00 PM",
+    "type": "Surgical Consultation",
+    "status": "Available",
+    "room": "Surgical Consult Room"
+  },
+  {
+    "id": "apt-104",
+    "vetId": "vet-01",
+    "date": "Tomorrow, 04:30 PM",
+    "time": "04:30 PM",
+    "type": "Vaccine Booster Check",
+    "status": "Unavailable",
+    "reason": "Reserved for Post-Op Review",
+    "room": "Recovery Wing"
+  },
+  {
+    "id": "apt-201",
+    "vetId": "vet-02",
+    "date": "Tomorrow, 09:30 AM",
+    "time": "09:30 AM",
+    "type": "Orthopedic Gait Evaluation",
+    "status": "Available",
+    "room": "Rehab Suite A"
+  },
+  {
+    "id": "apt-202",
+    "vetId": "vet-02",
+    "date": "Tomorrow, 11:00 AM",
+    "time": "11:00 AM",
+    "type": "Hydrotherapy & Laser Session",
+    "status": "Booked",
+    "patient": "Bella (German Shepherd)",
+    "room": "Aquatic Therapy Tank"
+  },
+  {
+    "id": "apt-203",
+    "vetId": "vet-02",
+    "date": "Tomorrow, 03:00 PM",
+    "time": "03:00 PM",
+    "type": "Senior Dog Mobility Consult",
+    "status": "Available",
+    "room": "Rehab Suite B"
+  },
+  {
+    "id": "apt-301",
+    "vetId": "vet-03",
+    "date": "Tomorrow, 10:00 AM",
+    "time": "10:00 AM",
+    "type": "Exotic Mammal Health Screening",
+    "status": "Available",
+    "room": "Exotics Clinic 3"
+  },
+  {
+    "id": "apt-302",
+    "vetId": "vet-03",
+    "date": "Tomorrow, 01:30 PM",
+    "time": "01:30 PM",
+    "type": "Avian Beak & Feather Exam",
+    "status": "Booked",
+    "patient": "Kiko (Sun Conure)",
+    "room": "Avian Sanctuary Room"
+  },
+  {
+    "id": "apt-401",
+    "vetId": "vet-04",
+    "date": "Today, On-Demand",
+    "time": "24/7 Triage Queue",
+    "type": "Emergency Urgent Care",
+    "status": "Available",
+    "room": "Emergency Trauma Bay"
+  }
+]

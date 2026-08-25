@@ -1,0 +1,218 @@
+[
+  {
+    "id": "prod-01",
+    "name": "Artisan Grain-Free Salmon & Sweet Potato Kibble",
+    "category": "Dog & Cat Food",
+    "price": 48.50,
+    "rating": 4.9,
+    "reviewsCount": 128,
+    "image": "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=800&q=80",
+    "description": "Wild-caught Alaskan salmon blended with slow-roasted sweet potatoes, taurine, and cold-pressed flaxseed oil for optimal coat shine and cardiovascular vitality.",
+    "badge": "Best Seller",
+    "inStock": true,
+    "specs": {
+      "Weight": "4.5 kg / 10 lbs",
+      "Life Stage": "All Life Stages",
+      "Key Ingredients": "Alaskan Salmon, Sweet Potato, Flaxseed, Cranberries",
+      "Protein": "32% Crude Protein"
+    }
+  },
+  {
+    "id": "prod-02",
+    "name": "Botanical Oatmeal & Chamomile Soothing Shampoo",
+    "category": "Grooming Essentials",
+    "price": 24.00,
+    "rating": 4.8,
+    "reviewsCount": 94,
+    "image": "https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=800&q=80",
+    "description": "pH-balanced hypoallergenic wash formulated with organic colloidal oatmeal, lavender blossom, and French chamomile to soothe irritated or dry pet dermis.",
+    "badge": "Organic",
+    "inStock": true,
+    "specs": {
+      "Volume": "500 ml / 16.9 fl oz",
+      "Formula": "Sulfate-free, Paraben-free, Cruelty-free",
+      "Scent": "Natural French Chamomile & Lavender",
+      "Origin": "Crafted in small batches"
+    }
+  },
+  {
+    "id": "prod-03",
+    "name": "Orthopedic Memory Foam Cloud Lounge Bed",
+    "category": "Bedding & Apparel",
+    "price": 89.00,
+    "rating": 5.0,
+    "reviewsCount": 210,
+    "image": "https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?auto=format&fit=crop&w=800&q=80",
+    "description": "Human-grade dual-density memory foam with a removable, water-repellent stonewashed linen cover that supports joint recovery and deep REM sleep.",
+    "badge": "Staff Pick",
+    "inStock": true,
+    "specs": {
+      "Dimensions": "90 cm x 70 cm x 18 cm",
+      "Core": "3-inch medical grade memory foam base",
+      "Cover": "Machine-washable organic stonewash linen",
+      "Colors": "Charcoal Grey, Oatmeal Sand"
+    }
+  },
+  {
+    "id": "prod-04",
+    "name": "Bio-Active Wild Antarctic Krill Oil Omega-3",
+    "category": "Health Supplements",
+    "price": 36.00,
+    "rating": 4.9,
+    "reviewsCount": 87,
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=800&q=80",
+    "description": "Pure sustainably-harvested Antarctic krill oil packed with phospholipid-bound EPA/DHA and natural astaxanthin for superior joint mobility, heart health, and cognitive clarity.",
+    "badge": "Veterinary Grade",
+    "inStock": true,
+    "specs": {
+      "Servings": "90 soft chews / 250ml pump",
+      "Purity": "Third-party tested for zero heavy metals",
+      "Dosage": "1 pump per 10kg body weight",
+      "Shelf Life": "24 months"
+    }
+  },
+  {
+    "id": "prod-05",
+    "name": "Natural Hevea Rubber Interactive Treat Dispenser",
+    "category": "Toys",
+    "price": 19.50,
+    "rating": 4.7,
+    "reviewsCount": 142,
+    "image": "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=800&q=80",
+    "description": "Ergonomically designed durable natural tree rubber puzzle toy that stimulates canine problem-solving skills, reduces separation anxiety, and satisfies instinctual chewing.",
+    "badge": "Durable",
+    "inStock": true,
+    "specs": {
+      "Material": "100% Non-toxic FSC-certified natural rubber",
+      "Size": "Medium (suitable for 8kg - 30kg)",
+      "Dishwasher Safe": "Top rack safe",
+      "Bounce": "Dynamic erratic bounce"
+    }
+  },
+  {
+    "id": "prod-06",
+    "name": "Freeze-Dried Raw Grass-Fed Venison Morsels",
+    "category": "Dog & Cat Food",
+    "price": 32.00,
+    "rating": 4.9,
+    "reviewsCount": 79,
+    "image": "https://images.unsplash.com/photo-1535930891776-0c2dfb7fda1a?auto=format&fit=crop&w=800&q=80",
+    "description": "Single-ingredient, flash freeze-dried pasture-raised venison liver and heart. Retains 98% of natural micronutrients, amino acids, and irresistible savory aroma.",
+    "badge": "High Protein",
+    "inStock": true,
+    "specs": {
+      "Net Weight": "200g (equivalent to 800g fresh meat)",
+      "Additives": "0% Preservatives, 0% Fillers",
+      "Use": "High-value training reward or meal topper",
+      "Storage": "Cool dry pantry storage"
+    }
+  },
+  {
+    "id": "prod-07",
+    "name": "Silent Ceramic Ultrasonic Pet Water Fountain (2.5L)",
+    "category": "Bedding & Apparel",
+    "price": 54.00,
+    "rating": 4.8,
+    "reviewsCount": 115,
+    "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+    "description": "Heavy glazed ceramic circulating water bowl with 5-stage coconut carbon filtration and whisper-quiet 20dB pump that naturally encourages optimal feline and canine hydration.",
+    "badge": "Smart Living",
+    "inStock": true,
+    "specs": {
+      "Capacity": "2.5 Liters / 84 fl oz",
+      "Filtration": "Activated carbon + ion exchange resin",
+      "Noise Level": "< 20 decibels",
+      "Power": "USB-C low voltage safety adapter"
+    }
+  },
+  {
+    "id": "prod-08",
+    "name": "Precision Stainless Steel Ergonomic Nail Clipper Kit",
+    "category": "Grooming Essentials",
+    "price": 21.00,
+    "rating": 4.7,
+    "reviewsCount": 63,
+    "image": "https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=800&q=80",
+    "description": "Surgical-grade stainless steel blades with an integrated safety quick-guard, LED cut-line illuminator, and a hidden precision diamond nail file.",
+    "badge": "Pro Choice",
+    "inStock": true,
+    "specs": {
+      "Blades": "Japanese 440C stainless steel",
+      "Safety": "Quick-stop sensor guard to prevent overcutting",
+      "Handle": "Non-slip matte silicone grip",
+      "Includes": "Diamond grit mini finishing file"
+    }
+  },
+  {
+    "id": "prod-09",
+    "name": "Multi-Strain Probiotic & Digestive Enzyme Powder",
+    "category": "Health Supplements",
+    "price": 29.50,
+    "rating": 4.9,
+    "reviewsCount": 105,
+    "image": "https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?auto=format&fit=crop&w=800&q=80",
+    "description": "10 billion CFUs across 6 resilient gut flora strains combined with organic prebiotics to eliminate digestive gas, stool irregularities, and itchy skin flares.",
+    "badge": "Clinically Proven",
+    "inStock": true,
+    "specs": {
+      "Count": "120g powder (60-day supply for medium pets)",
+      "Strains": "L. acidophilus, B. animalis, E. faecium",
+      "Flavor": "Natural roasted chicken broth aroma",
+      "Storage": "Room temperature stable"
+    }
+  },
+  {
+    "id": "prod-10",
+    "name": "Minimalist Waxed Canvas All-Weather Harness & Leash Set",
+    "category": "Bedding & Apparel",
+    "price": 62.00,
+    "rating": 4.9,
+    "reviewsCount": 164,
+    "image": "https://images.unsplash.com/photo-1534361960057-19889db9621e?auto=format&fit=crop&w=800&q=80",
+    "description": "Waterproof waxed cotton canvas with solid matte black brass hardware, dual D-ring front-clip control, and breathable air-mesh padding for comfort during city strolls.",
+    "badge": "Signature",
+    "inStock": true,
+    "specs": {
+      "Sizes": "XS, S, M, L, XL adjustable straps",
+      "Hardware": "Matte black solid forged brass",
+      "Leash Length": "1.8 meters / 6 feet with traffic handle",
+      "Reflective": "Subtle 3M tonal edge piping"
+    }
+  },
+  {
+    "id": "prod-11",
+    "name": "Nordic Feather Teaser & Catnip Infused Wool Balls",
+    "category": "Toys",
+    "price": 16.00,
+    "rating": 4.8,
+    "reviewsCount": 82,
+    "image": "https://images.unsplash.com/photo-1561948955-570b270e7c36?auto=format&fit=crop&w=800&q=80",
+    "description": "Hand-felted 100% New Zealand organic wool rolling balls infused with organic Canadian catnip, paired with a solid beechwood wand and cruelty-free guinea fowl feathers.",
+    "badge": "Eco Friendly",
+    "inStock": true,
+    "specs": {
+      "Wand": "Solid beechwood 45cm handle",
+      "Balls": "Set of 3 wool balls with organic catnip core",
+      "Safety": "Zero plastic bells or hazardous wires",
+      "Handmade": "Artisan felted"
+    }
+  },
+  {
+    "id": "prod-12",
+    "name": "Advanced Advanced Dental Enzymatic Water Additive",
+    "category": "Health Supplements",
+    "price": 22.50,
+    "rating": 4.7,
+    "reviewsCount": 73,
+    "image": "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=800&q=80",
+    "description": "Odorless, tasteless veterinary formula that breaks down tartar matrix, eliminates bad breath bacteria at the gumline, and prevents periodontitis with simple daily water bowl dosing.",
+    "badge": "Easy Dental",
+    "inStock": true,
+    "specs": {
+      "Volume": "473 ml / 16 fl oz",
+      "Active": "Zinc gluconate, papain enzyme, green tea extract",
+      "Directions": "1 capful per 500ml of drinking water",
+      "Flavor": "Zero taste / 100% accepted by picky pets"
+    }
+  }
+]

@@ -1,0 +1,152 @@
+{
+  "hotlines": [
+    {
+      "id": "hotline-01",
+      "name": "ASPCA National Animal Poison Control Center",
+      "number": "+1 (888) 426-4435",
+      "availability": "24 Hours / 365 Days",
+      "description": "Premier North American veterinary toxicology center staffed by board-certified toxicologists.",
+      "isPrimary": true,
+      "badge": "Immediate Toxicology Help"
+    },
+    {
+      "id": "hotline-02",
+      "name": "Pet Poison Helpline 24/7",
+      "number": "+1 (855) 764-7661",
+      "availability": "24/7 Dedicated Line",
+      "description": "Comprehensive animal poison control service for pet owners and veterinary clinics.",
+      "isPrimary": false,
+      "badge": "24/7 Critical Line"
+    },
+    {
+      "id": "hotline-03",
+      "name": "FurEver 24/7 Emergency Dispatch & Triage",
+      "number": "+1 (800) 555-9911",
+      "availability": "24/7 Instant Doctor On-Duty",
+      "description": "Direct emergency triage line connecting to our central hospital trauma bay team.",
+      "isPrimary": true,
+      "badge": "Trauma & Dispatch"
+    }
+  ],
+  "clinics": [
+    {
+      "id": "clinic-01",
+      "name": "FurEver Central 24/7 Emergency Trauma Hospital",
+      "address": "450 Medical Arts Boulevard, Central Metro",
+      "phone": "+1 (800) 555-9911",
+      "distance": "1.8 miles away",
+      "openStatus": "Open 24/7/365",
+      "facilities": ["ICU Oxygen Cages", "Digital CT & X-Ray", "Emergency Surgery Suites", "Blood Bank"]
+    },
+    {
+      "id": "clinic-02",
+      "name": "Metropolitan Animal Specialty & Emergency Pavilion",
+      "address": "128 River Parkway, West Wing",
+      "phone": "+1 (800) 555-8844",
+      "distance": "4.2 miles away",
+      "openStatus": "Open 24/7",
+      "facilities": ["Boarded Criticalists", "Ultrasound", "Transfusion Therapy", "Isolation Wards"]
+    },
+    {
+      "id": "clinic-03",
+      "name": "North Valley Veterinary Critical Care Center",
+      "address": "880 North Pines Road, Suite 10",
+      "phone": "+1 (800) 555-3320",
+      "distance": "6.9 miles away",
+      "openStatus": "Open 24/7",
+      "facilities": ["Surgical Trauma Team", "Endoscopy", "Post-Op ICU Monitoring"]
+    }
+  ],
+  "firstAidProtocols": [
+    {
+      "id": "aid-cpr",
+      "title": "Cardiopulmonary Resuscitation (CPR)",
+      "urgency": "Code Red (Immediate)",
+      "steps": [
+        "Check airway: Pull tongue forward, remove foreign obstruction with your fingers if visible.",
+        "Check pulse at femoral artery (inner high thigh) or listen to left chest wall behind elbow.",
+        "Place pet on right side on firm surface. Position hands over widest part of rib cage.",
+        "Perform compressions at 100-120 bpm (to the beat of 'Stayin' Alive'), compressing 1/3 to 1/2 chest width.",
+        "Give 30 chest compressions followed by 2 rescue breaths through sealed nostrils with mouth held closed."
+      ]
+    },
+    {
+      "id": "aid-choking",
+      "title": "Airway Obstruction & Choking (Heimlich)",
+      "urgency": "Emergency Action",
+      "steps": [
+        "Look inside mouth: Grasp upper jaw with one hand over muzzle and lower jaw with other.",
+        "If object is visible and accessible, sweep gently with index finger; do not push deeper.",
+        "Small pet: Hold upside down against your chest with head downward and apply firm upward abdominal thrusts.",
+        "Large pet: Stand behind dog, place fist under belly behind last rib cage, compress upward and forward sharply 4-5 times."
+      ]
+    },
+    {
+      "id": "aid-bleeding",
+      "title": "Severe Hemorrhage & Wound Pressure",
+      "urgency": "High Priority",
+      "steps": [
+        "Place sterile gauze or clean cloth directly over bleeding site with continuous firm manual pressure.",
+        "Maintain continuous pressure for minimum 5 full minutes without lifting to check.",
+        "If blood soaks through, add additional gauze layers on top without removing bottom layer.",
+        "Elevate bleeding limb above heart level if no bone fractures are suspected. Bandage firmly and transport."
+      ]
+    },
+    {
+      "id": "aid-heatstroke",
+      "title": "Hyperthermia & Heatstroke Cooling Protocol",
+      "urgency": "High Priority",
+      "steps": [
+        "Move pet immediately into shade or air-conditioned vehicle.",
+        "Apply cool (NOT ice-cold) tap water over neck, paw pads, and groin areas.",
+        "Turn fans directly toward the pet to facilitate evaporative cooling.",
+        "Stop cooling once rectal temperature drops to 39.4°C (103°F) to prevent hypothermic rebound shock.",
+        "Never submerge pet in ice baths or force water ingestion."
+      ]
+    }
+  ],
+  "commonToxins": [
+    {
+      "name": "Dark Chocolate & Cocoa",
+      "substance": "Theobromine & Caffeine",
+      "toxicity": "Severe (High)",
+      "symptoms": "Vomiting, rapid heart rate, muscle tremors, seizures, hyperthermia",
+      "action": "Immediate veterinary emesis induction if within 2 hours. Call poison helpline immediately."
+    },
+    {
+      "name": "Xylitol (Birch Sugar / Artificial Sweeteners)",
+      "substance": "Xylitol / E967 (in gum, peanut butter, candies)",
+      "toxicity": "Critical (Extreme Lethality in Dogs)",
+      "symptoms": "Massive insulin spike, acute hypoglycemia within 30 min, acute liver necrosis",
+      "action": "Emergency hospital transport with IV dextrose therapy required immediately."
+    },
+    {
+      "name": "Lilies (All Lilium & Hemerocallis species)",
+      "substance": "Unknown Feline Nephrotoxin",
+      "toxicity": "Fatal to Cats (Even pollen/water from vase)",
+      "symptoms": "Anorexia, vomiting, acute irreversible renal failure within 24-72 hours",
+      "action": "Immediate 48-hour aggressive IV fluid diuresis at veterinary hospital."
+    },
+    {
+      "name": "Grapes, Raisins & Sultanas",
+      "substance": "Tartaric Acid & Potassium Bitartrate",
+      "toxicity": "Severe (Acute Kidney Injury)",
+      "symptoms": "Lethargy, abdominal tenderness, dehydration, oliguria/anuria",
+      "action": "Hospital decontamination and renal monitoring within 2-4 hours."
+    },
+    {
+      "name": "Antifreeze (Ethylene Glycol)",
+      "substance": "Ethylene Glycol (Sweet-tasting motor fluid)",
+      "toxicity": "Critical / Lethal (Rapid progression)",
+      "symptoms": "Drunken stumbling gait, severe vomiting, metabolic acidosis, renal crystals",
+      "action": "Antidote (4-MP / Fomepizole or Ethanol) must be administered within 3 hours."
+    },
+    {
+      "name": "Human NSAIDs (Ibuprofen, Naproxen, Acetaminophen)",
+      "substance": "Prostaglandin synthesis blockers",
+      "toxicity": "Severe to Fatal",
+      "symptoms": "Gastric perforations, severe GI bleeding, acute kidney failure, methemoglobinemia (cats)",
+      "action": "Never give human painkillers. Transport for charcoal gastric binding and gastroprotectants."
+    }
+  ]
+}

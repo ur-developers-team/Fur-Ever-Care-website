@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <meta name="description" content="FurEver Care — They Deserve Forever Love. An all-in-one digital pet-care ecosystem for Pet Owners, Veterinarians, and Animal Shelters." />
+    <meta name="theme-color" content="#090A0C" />
+    <title>FurEver Care — They Deserve Forever Love</title>
+    
+    <!-- Early theme initialization to eliminate any theme flash -->
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('furEverTheme') || localStorage.getItem('furever_theme');
+          var isDark = saved ? saved === 'dark' : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+            document.documentElement.setAttribute('data-theme', 'dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.setAttribute('data-theme', 'light');
+          }
+        } catch(e) {}
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-theme-bg text-theme-text selection:bg-black selection:text-white dark:selection:bg-white dark:selection:text-black antialiased min-h-screen flex flex-col">
+    <div id="root" class="flex flex-col min-h-screen"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,225 @@
+{
+  "hubCategories": [
+    {
+      "id": "hub-move",
+      "title": "MOVE & PLAY",
+      "category": "Exercise",
+      "icon": "Activity",
+      "description": "Targeted cardiovascular workouts, agility drills, and cardio games.",
+      "activitiesCount": 5,
+      "tag": "Daily Cardio"
+    },
+    {
+      "id": "hub-brain",
+      "title": "BRAIN TIME",
+      "category": "Mental Stimulation",
+      "icon": "Brain",
+      "description": "Scent puzzles, cognitive games, and problem-solving enrichment.",
+      "activitiesCount": 5,
+      "tag": "Mind Workout"
+    },
+    {
+      "id": "hub-groom",
+      "title": "GROOMING GUIDE",
+      "category": "Hygiene & Dermis",
+      "icon": "Scissors",
+      "description": "Coat line-brushing, paw pad inspection, and ear sanitization.",
+      "activitiesCount": 5,
+      "tag": "Coat Health"
+    },
+    {
+      "id": "hub-train",
+      "title": "5-MIN TRAINING",
+      "category": "Marker Training",
+      "icon": "GraduationCap",
+      "description": "Bite-sized positive reinforcement command drills.",
+      "activitiesCount": 5,
+      "tag": "Obedience"
+    },
+    {
+      "id": "hub-hydration",
+      "title": "HYDRATION CHECK",
+      "category": "Vital Fluids",
+      "icon": "Droplets",
+      "description": "Daily water fountain hygiene and hydration observation.",
+      "activitiesCount": 3,
+      "tag": "Renal Health"
+    },
+    {
+      "id": "hub-bond",
+      "title": "QUALITY TIME",
+      "category": "Emotional Bond",
+      "icon": "Heart",
+      "description": "Uninterrupted 10-minute affection, gentle strokes, and quiet bonding.",
+      "activitiesCount": 4,
+      "tag": "Oxytocin Boost"
+    }
+  ],
+  "moveActivities": [
+    {
+      "id": "move-1",
+      "title": "Brisk Scent Walk",
+      "duration": 600,
+      "durationLabel": "10:00",
+      "difficulty": "Easy",
+      "calories": "45 kcal",
+      "instructions": "Walk at a steady pace allowing 3 deliberate 60-second sniffing stations at green patches.",
+      "tips": "Sniffing decompresses the canine nervous system."
+    },
+    {
+      "id": "move-2",
+      "title": "Indoor Hallway Fetch",
+      "duration": 300,
+      "durationLabel": "05:00",
+      "difficulty": "Moderate",
+      "calories": "35 kcal",
+      "instructions": "Roll a soft rubber toy down a carpeted hallway, asking for a gentle drop before the next throw.",
+      "tips": "Ensure non-slip rugs are placed on hardwood turns."
+    },
+    {
+      "id": "move-3",
+      "title": "Agility Pillow Slalom",
+      "duration": 480,
+      "durationLabel": "08:00",
+      "difficulty": "Active",
+      "calories": "60 kcal",
+      "instructions": "Place 4 cushions in a line on the living room rug. Guide your companion through the slalom with a treat lure.",
+      "tips": "Builds rear-end awareness and core stabilization."
+    },
+    {
+      "id": "move-4",
+      "title": "Gentle Stretch & Bow",
+      "duration": 180,
+      "durationLabel": "03:00",
+      "difficulty": "Easy",
+      "calories": "15 kcal",
+      "instructions": "Lure treat between front paws towards chest to induce a natural play-bow spinal stretch.",
+      "tips": "Great for waking up joints before walks."
+    }
+  ],
+  "brainActivities": [
+    {
+      "id": "brain-1",
+      "title": "Find the Treat (Cup Shell Game)",
+      "difficulty": "Medium",
+      "time": "5 Mins",
+      "instructions": "Place a healthy treat under one of three overturned paper cups. Shuffle gently and let your pet nudge the winning cup.",
+      "reward": "Sharpens visual focus and scent pinpointing."
+    },
+    {
+      "id": "brain-2",
+      "title": "Name Recognition Speed Recall",
+      "difficulty": "Easy",
+      "time": "4 Mins",
+      "instructions": "Walk 5 steps away, say your companion's name in an upbeat tone. Immediately reward with enthusiastic praise the moment they make eye contact.",
+      "reward": "Strengthens baseline emergency recall."
+    },
+    {
+      "id": "brain-3",
+      "title": "Muffin Tin Scent Puzzle",
+      "difficulty": "High",
+      "time": "8 Mins",
+      "instructions": "Place treats in the cups of a 6-hole muffin tin and cover each cup with a tennis ball. Your companion must lift the balls to discover the prizes.",
+      "reward": "Provides intense olfactory enrichment."
+    },
+    {
+      "id": "brain-4",
+      "title": "Hide & Seek Behind the Door",
+      "difficulty": "Medium",
+      "time": "6 Mins",
+      "instructions": "Have your companion 'Stay' in the living room, hide behind a bedroom door, and call them once. Celebrate excitedly when they find you.",
+      "reward": "Builds joyful problem-solving confidence."
+    }
+  ],
+  "groomingSteps": [
+    {
+      "id": "groom-1",
+      "step": "Gentle Line-Brushing",
+      "description": "Part fur to the skin and brush outward with a soft pin or slicker brush to remove loose undercoat without scratching the dermis."
+    },
+    {
+      "id": "groom-2",
+      "step": "Paw Pad & Webbing Check",
+      "description": "Inspect between digital pads for burrs, pebble debris, or skin irritation. Apply a pea-sized amount of natural wax balm if pads feel dry."
+    },
+    {
+      "id": "groom-3",
+      "step": "Botanical Ear Cleaning",
+      "description": "Dampen a cotton pad with veterinary ear cleanser and gently wipe outer ear folds. Never insert cotton swabs into the internal ear canal."
+    },
+    {
+      "id": "groom-4",
+      "step": "Nail & Quick Inspection",
+      "description": "Observe nail length; when standing on hard floors, nails should not click or twist toes sideways. Trim or grind only the clear tip."
+    },
+    {
+      "id": "groom-5",
+      "step": "Enzymatic Dental Foam",
+      "description": "Apply poultry or vanilla enzymatic dental paste along gumline to inhibit tartar-forming plaque bacteria without required brushing."
+    }
+  ],
+  "trainingCues": [
+    {
+      "id": "cue-sit",
+      "name": "Sit",
+      "objective": "Reliable sitting posture on first verbal or hand signal.",
+      "steps": [
+        "Hold treat close to pet's nose at eye level.",
+        "Move hand slowly backward over their forehead until rear naturally lowers.",
+        "The instant rear touches ground, say 'Yes!' and release treat."
+      ]
+    },
+    {
+      "id": "cue-stay",
+      "name": "Stay / Wait",
+      "objective": "Remaining stationary until clear release word ('Free!').",
+      "steps": [
+        "Ask pet to Sit. Hold flat open palm towards them and say 'Stay'.",
+        "Take 1 single step backward, pause 2 seconds, step back to them.",
+        "Mark 'Yes!' and reward before they move. Gradually increase distance."
+      ]
+    },
+    {
+      "id": "cue-come",
+      "name": "Come (Recall)",
+      "objective": "Immediate joyful sprint to guardian on first call.",
+      "steps": [
+        "Crouch down low with open arms to create an inviting body silhouette.",
+        "Call name + 'Come!' in a high-pitch enthusiastic tone.",
+        "Deliver jackpot (3 tiny treats) and gentle chest scratches upon arrival."
+      ]
+    },
+    {
+      "id": "cue-leave",
+      "name": "Leave It",
+      "objective": "Ignoring dropped food or dangerous floor objects instantly.",
+      "steps": [
+        "Hold a low-value treat inside a closed fist. Let pet sniff/paw fist.",
+        "The moment pet pulls nose away or stops pawing, say 'Yes!' and give treat from opposite hand.",
+        "Pet learns that disengaging from the item is what unlocks the reward."
+      ]
+    }
+  ],
+  "bondingIdeas": [
+    {
+      "id": "bond-1",
+      "title": "The 10-Minute Quiet Sanctuary",
+      "desc": "Turn off TV and phones. Sit comfortably on the floor at your pet's level and gently stroke shoulders while breathing slowly."
+    },
+    {
+      "id": "bond-2",
+      "title": "Heart-to-Heart Eye Contact",
+      "desc": "Share soft, relaxed eye gazes with your companion while speaking in a calm, soothing voice to trigger oxytocin hormone release in both of you."
+    },
+    {
+      "id": "bond-3",
+      "title": "Sunbeam Lounging Together",
+      "desc": "Join your pet in their favorite sunny window patch with a favorite book or quiet music."
+    },
+    {
+      "id": "bond-4",
+      "title": "Soothing Ear-Base Massage",
+      "desc": "Use the pads of your thumbs to make slow circular strokes around the base of both ears. This stimulates the vagus nerve and lowers heart rate."
+    }
+  ]
+}

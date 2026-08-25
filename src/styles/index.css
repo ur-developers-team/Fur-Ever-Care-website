@@ -1,0 +1,213 @@
+@import "tailwindcss";
+
+:root {
+  /* Permanent Brand Theme: Premium Pink + Pure White + Charcoal Typography */
+  --background: #FFFFFF;
+  --bg-primary: #FFFFFF;
+  --surface: #FFFFFF;
+  --bg-surface: #FFFFFF;
+  --surface-soft: #FFF5F8;
+  --bg-surface-secondary: #FFF5F8;
+  --bg-surface-tertiary: #FDE8EF;
+  --bg-elevated: #FFFFFF;
+
+  --primary-pink: #E85D8C;
+  --primary-pink-dark: #C83E70;
+  --primary-pink-light: #FDE3EC;
+  --accent-pink: #E85D8C;
+  --accent-pink-hover: #C83E70;
+  --accent-pink-subtle: #FFF0F5;
+
+  --text-primary: #171717; /* Dark Charcoal / Black */
+  --text-secondary: #555555; /* Medium Grey */
+  --text-muted: #777777; /* Soft Grey */
+  --text-subtle: #999999;
+
+  --border: #E9DDE2;
+  --border-color: #E9DDE2;
+  --border-subtle: #F6EDF1;
+
+  --success: #10B981;
+  --warning: #F59E0B;
+  --error: #EF4444;
+
+  --navbar-bg: rgba(255, 255, 255, 0.96);
+  --navbar-border: rgba(233, 221, 226, 0.85);
+
+  --shadow-sm: 0 1px 2px 0 rgba(232, 93, 140, 0.04);
+  --shadow-card: 0 4px 20px -2px rgba(232, 93, 140, 0.06), 0 2px 6px -1px rgba(0, 0, 0, 0.04);
+  --shadow-hover: 0 16px 36px -4px rgba(232, 93, 140, 0.14), 0 4px 12px -2px rgba(0, 0, 0, 0.04);
+  --shadow-dropdown: 0 16px 40px -4px rgba(23, 23, 23, 0.10), 0 6px 16px -2px rgba(232, 93, 140, 0.06);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: clip;
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Ensure all section headings stay visible below fixed navbar on scroll */
+section[id], div[id] {
+  scroll-margin-top: 90px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  letter-spacing: -0.03em;
+}
+
+/* Fluid Responsive Typography Utilities */
+.text-display-hero {
+  font-size: clamp(2.15rem, 5.2vw, 4.5rem);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  font-weight: 800;
+}
+
+.text-heading-section {
+  font-size: clamp(1.75rem, 3.8vw, 2.85rem);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+}
+
+.text-heading-card {
+  font-size: clamp(1.125rem, 2vw, 1.4rem);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+/* Custom Smooth Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-subtle);
+}
+
+/* Glassmorphic Fixed Navbar & Surfaces */
+.glass-navbar {
+  background-color: var(--navbar-bg);
+  border-bottom: 1px solid var(--navbar-border);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+/* 3D Perspective Card Utilities */
+.perspective-container {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.tilt-inner {
+  transition: transform 0.15s cubic-bezier(0.2, 0, 0, 1);
+  will-change: transform;
+}
+
+/* Fast & Efficient Keyframe animations using transform/opacity */
+@keyframes float {
+  0%, 100% { transform: translate3d(0, 0px, 0); }
+  50% { transform: translate3d(0, -6px, 0); }
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translate3d(0, 0px, 0) rotate(0deg); }
+  50% { transform: translate3d(0, -8px, 0) rotate(1deg); }
+}
+
+@keyframes ticker {
+  0% { transform: translate3d(0%, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+@keyframes fadeInFast {
+  from { opacity: 0; transform: translate3d(0, 6px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes scaleInFast {
+  from { opacity: 0; transform: scale(0.97); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideInRightFast {
+  from { transform: translate3d(100%, 0, 0); }
+  to { transform: translate3d(0, 0, 0); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.animate-ticker {
+  animation: ticker 35s linear infinite;
+}
+
+.animate-fadeIn {
+  animation: fadeInFast 0.18s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-scaleIn {
+  animation: scaleInFast 0.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slideInRight {
+  animation: slideInRightFast 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Responsive Touch Target Minimums */
+button, a, input, select, textarea {
+  touch-action: manipulation;
+  min-height: 38px;
+}
+
+/* Focus Visible Rings for Accessibility */
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 2px;
+}
+
+/* Accessibility: Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

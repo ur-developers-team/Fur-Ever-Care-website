@@ -1,0 +1,95 @@
+{
+  "notice": "A fun, bonding characterization to celebrate your pet's unique soul and spirit.",
+  "questions": [
+    {
+      "id": "pq1",
+      "question": "How does your pet greet new visitors at the front door?",
+      "options": [
+        { "text": "Rushes over with joyful tail wags or friendly chirps", "type": "playful" },
+        { "text": "Cautiously sniffs from a safe distance before warming up", "type": "explorer" },
+        { "text": "Walks over gently asking for immediate head scratches", "type": "cuddle" },
+        { "text": "Watches calmly from their favorite high vantage spot", "type": "zen" }
+      ]
+    },
+    {
+      "id": "pq2",
+      "question": "What is their dream weekend activity?",
+      "options": [
+        { "text": "Hiking a new woodland trail with infinite new scents", "type": "explorer" },
+        { "text": "Curling up on your chest or lap for a 3-hour movie marathon", "type": "cuddle" },
+        { "text": "A relentless game of fetch or laser chase in the living room", "type": "playful" },
+        { "text": "Sunbathing in a warm window spot while listening to birds", "type": "zen" }
+      ]
+    },
+    {
+      "id": "pq3",
+      "question": "When introduced to a new mystery object or puzzle toy...",
+      "options": [
+        { "text": "Paws and attacks it enthusiastically with excitement", "type": "playful" },
+        { "text": "Methodically investigates every angle until solved", "type": "explorer" },
+        { "text": "Looks at you lovingly to solve it together", "type": "cuddle" },
+        { "text": "Inspects it with dignified patience without rushing", "type": "zen" }
+      ]
+    },
+    {
+      "id": "pq4",
+      "question": "Which single phrase best captures their daily essence?",
+      "options": [
+        { "text": "'Always on the move, sniffing out the next adventure.'", "type": "explorer" },
+        { "text": "'The world's sweetest velcro shadow and snuggle expert.'", "type": "cuddle" },
+        { "text": "'A vibrant ball of endless enthusiasm and comedy.'", "type": "playful" },
+        { "text": "'A soulful, wise observer with a gentle presence.'", "type": "zen" }
+      ]
+    }
+  ],
+  "archetypes": {
+    "explorer": {
+      "name": "The Brave Explorer",
+      "subtitle": "Curious • Independent • Keen Senses",
+      "tagline": "Always leading the expedition with an adventurous spirit.",
+      "description": "Your companion possesses a deep, instinctual drive to discover the world. They thrive on sensory enrichment, new walking trails, and complex puzzle toys that challenge their sharp mind.",
+      "idealActivities": [
+        "Scent-tracking nosework trails in open parks",
+        "Interactive puzzle treat feeders and foraging mats",
+        "Exploring scenic new outdoor paths with varied terrain"
+      ],
+      "bestToyMatch": "Multi-Layer Maze Treat Dispensers & Snuffle Mats"
+    },
+    "cuddle": {
+      "name": "The Cuddle Companion",
+      "subtitle": "Affectionate • Empathetic • Soulful Shadow",
+      "tagline": "A devoted heart whose greatest joy is simply being by your side.",
+      "description": "Your pet is an emotional genius who tunes into your mood effortlessly. They find peace and happiness in gentle physical contact, evening snuggles, and sharing quiet moments with their favorite human.",
+      "idealActivities": [
+        "Relaxing 15-minute gentle acupressure grooming sessions",
+        "Sharing peaceful sunbeams on a soft sheepskin rug",
+        "Calm acoustic music relaxation before sleep"
+      ],
+      "bestToyMatch": "Ultra-Plush Organic Cotton Comfort Bedding & Heartbeat Cushions"
+    },
+    "playful": {
+      "name": "The Playful Spirit",
+      "subtitle": "Energetic • Joyful • Life of the House",
+      "tagline": "Spreading non-stop happiness and theatrical comedy daily.",
+      "description": "Pure unadulterated joy! This companion turns every cardboard box, squeaky toy, and tennis ball into an Olympic championship. Their radiant enthusiasm is contagious and keeps everyone smiling.",
+      "idealActivities": [
+        "Ergonomic rubber toy agility drills & fetch games",
+        "Hide-and-seek games around living room corners",
+        "Short 5-minute trick training micro-sessions"
+      ],
+      "bestToyMatch": "Erratic Natural Tree Rubber Bouncers & Feather Wands"
+    },
+    "zen": {
+      "name": "The Zen Guardian",
+      "subtitle": "Observant • Dignified • Calm Anchor",
+      "tagline": "A tranquil soul offering quiet loyalty and majestic poise.",
+      "description": "Patient, thoughtful, and serene. The Zen Guardian rarely makes a fuss, preferring to watch over the household with dignified wisdom. They bring a peaceful grounding energy to your home.",
+      "idealActivities": [
+        "Quiet balcony or patio observation perches",
+        "Slow, rhythmic brushing under gentle morning light",
+        "Low-arousal natural chew relaxation"
+      ],
+      "bestToyMatch": "Orthopedic Memory Foam Cloud Lounge & Ceramic Water Fountains"
+    }
+  }
+}

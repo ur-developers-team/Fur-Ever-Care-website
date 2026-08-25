@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fureverConfiguration>
+  <appInfo>
+    <name>FurEver Care</name>
+    <tagline>They Deserve Forever Love.</tagline>
+    <version>2.4.0-Production</version>
+    <organization>FurEver Global Veterinary &amp; Companion Alliance</organization>
+    <foundedYear>2021</foundedYear>
+    <mission>To elevate pet well-being through integrated veterinary medicine, compassionate rescue logistics, and empowering pet parents with verified clinical wisdom.</mission>
+    <vision>A world where every companion animal receives lifelong compassionate care, individualized preventive medicine, and a loving forever home.</vision>
+    <emergencyLine>+1 (800) 555-9911</emergencyLine>
+    <headquarters>450 Medical Arts Boulevard, Central Metro, CA 94103</headquarters>
+    <supportEmail>concierge@furevercare.org</supportEmail>
+  </appInfo>
+
+  <navigation>
+    <navItem id="hero" label="Home" icon="Home" isPrimary="true" />
+    <navItem id="about" label="About" icon="Info" isPrimary="true" />
+    <navItem id="pet-care" label="Pet Care" icon="HeartPulse" isPrimary="true" />
+    <navItem id="products" label="Products" icon="ShoppingBag" isPrimary="true" />
+    <navItem id="veterinary" label="Veterinary" icon="Stethoscope" isPrimary="true" />
+    <navItem id="adoption" label="Adoption" icon="Sparkles" isPrimary="true" />
+    <navItem id="emergency" label="Emergency" icon="AlertTriangle" isPrimary="true" badge="24/7" />
+    <navItem id="contact" label="Contact" icon="PhoneCall" isPrimary="true" />
+  </navigation>
+
+  <userCategories>
+    <category key="owner">
+      <title>Pet Owner</title>
+      <description>Personalized companion wellness profiles, feeding &amp; grooming trackers, and reminder hubs.</description>
+      <icon>User</icon>
+    </category>
+    <category key="veterinarian">
+      <title>Veterinarian</title>
+      <description>Clinical appointments management, multi-patient medical history, and diagnostics console.</description>
+      <icon>Stethoscope</icon>
+    </category>
+    <category key="shelter">
+      <title>Animal Shelter</title>
+      <description>Rescue intake listings, adoption candidate matchmaking, and community event coordination.</description>
+      <icon>Building2</icon>
+    </category>
+  </userCategories>
+
+  <accreditations>
+    <certification id="cert-01">
+      <name>AAHA Accredited Excellence</name>
+      <issuer>American Animal Hospital Association</issuer>
+      <level>Tier-1 Clinical Gold Standard</level>
+      <year>2026</year>
+    </certification>
+    <certification id="cert-02">
+      <name>Fear-Free Certified Practice</name>
+      <issuer>Fear Free Pets Global</issuer>
+      <level>Practice-Wide Certification</level>
+      <year>2026</year>
+    </certification>
+    <certification id="cert-03">
+      <name>Cat Friendly Practice Gold</name>
+      <issuer>American Association of Feline Practitioners</issuer>
+      <level>Gold Standard Hospital</level>
+      <year>2026</year>
+    </certification>
+    <certification id="cert-04">
+      <name>VECCS Certified Trauma Center</name>
+      <issuer>Veterinary Emergency &amp; Critical Care Society</issuer>
+      <level>Level I 24/7 Emergency Facility</level>
+      <year>2026</year>
+    </certification>
+  </accreditations>
+
+  <features>
+    <feature key="wellnessScore" enabled="true" refreshRateSec="3600" algorithm="clinical-composite-v3" />
+    <feature key="geoTicker" enabled="true" fallbackLocation="Metropolitan Care Hub" />
+    <feature key="simulationCounter" enabled="true" initialCount="142850" tickStep="1" />
+    <feature key="bAndWThemes" enabled="true" defaultTheme="light" />
+  </features>
+</fureverConfiguration>

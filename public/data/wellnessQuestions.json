@@ -1,0 +1,92 @@
+{
+  "disclaimer": "This interactive assessment provides general guardian wellness guidance and is strictly NOT a veterinary diagnosis. For medical evaluations, always consult a licensed veterinarian.",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Is your pet eating normally and showing eager appetite?",
+      "category": "Appetite & Nutrition",
+      "description": "Consistent meal consumption is one of the most reliable indicators of metabolic equilibrium.",
+      "options": [
+        { "label": "Yes, robust appetite", "score": 2, "flag": "normal" },
+        { "label": "Somewhat picky / slower than usual", "score": 1, "flag": "monitor" },
+        { "label": "Refusing food / missed meals", "score": 0, "flag": "alert" }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Are they drinking water at a consistent, healthy rate?",
+      "category": "Hydration Balance",
+      "description": "Neither sudden excessive drinking (polydipsia) nor refusal to drink should be overlooked.",
+      "options": [
+        { "label": "Yes, normal fluid intake", "score": 2, "flag": "normal" },
+        { "label": "Not sure / haven't observed closely", "score": 1, "flag": "monitor" },
+        { "label": "Drinking excessively or very little", "score": 0, "flag": "alert" }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "Are they active, alert, and moving comfortably without stiffness?",
+      "category": "Mobility & Energy",
+      "description": "Observe ease of rising from sleep, jumping onto furniture, or enthusiasm for daily walks.",
+      "options": [
+        { "label": "Yes, energetic & playful", "score": 2, "flag": "normal" },
+        { "label": "A bit slow or mild hesitation", "score": 1, "flag": "monitor" },
+        { "label": "Lethargic, limping, or reluctant to move", "score": 0, "flag": "alert" }
+      ]
+    },
+    {
+      "id": "q4",
+      "question": "Does their coat look glossy and skin free from flaking or redness?",
+      "category": "Dermatological Health",
+      "description": "The skin barrier directly reflects systemic immune, allergic, and nutritional well-being.",
+      "options": [
+        { "label": "Yes, shiny coat & clear skin", "score": 2, "flag": "normal" },
+        { "label": "Minor dander / occasional itching", "score": 1, "flag": "monitor" },
+        { "label": "Persistent scratching, redness, or hotspots", "score": 0, "flag": "alert" }
+      ]
+    },
+    {
+      "id": "q5",
+      "question": "Have you noticed any unusual vocalization, hiding, or bathroom changes?",
+      "category": "Behavioral Signals",
+      "description": "Subtle behavioral shifts often signal internal discomfort before visible pain appears.",
+      "options": [
+        { "label": "No, content and relaxed", "score": 2, "flag": "normal" },
+        { "label": "Slightly more reserved today", "score": 1, "flag": "monitor" },
+        { "label": "Hiding, whining, or litter box accidents", "score": 0, "flag": "alert" }
+      ]
+    }
+  ],
+  "recommendations": {
+    "high": {
+      "rating": "Excellent Wellness Vitality",
+      "badge": "Vibrant Health Baseline",
+      "summary": "Your companion demonstrates strong positive health markers across appetite, mobility, and demeanor.",
+      "points": [
+        "Continue current balanced nutrition and hydration schedules.",
+        "Maintain routine daily exercise and cognitive playtime.",
+        "Ensure annual preventive vaccine booster dates remain on schedule."
+      ]
+    },
+    "medium": {
+      "rating": "Fair — Minor Observation Recommended",
+      "badge": "Monitor Closely",
+      "summary": "A few slight irregularities were noted. Keep a daily log of water and meal consumption over the next 48 hours.",
+      "points": [
+        "Track meal finishing times and check for seasonal dander or allergens.",
+        "Provide extra rest in an orthopedic bed away from household noise.",
+        "If hesitation or low appetite continues for more than 48 hours, schedule a clinical consult."
+      ]
+    },
+    "low": {
+      "rating": "Attention Recommended",
+      "badge": "Veterinary Consultation Advised",
+      "summary": "Responses indicate potential discomfort, sudden appetite shift, or reduced mobility that warrants professional review.",
+      "points": [
+        "Observe for fever, gum color changes, or persistent refusal of hydration.",
+        "Avoid forced exercise and provide a warm, quiet sanctuary.",
+        "Consider scheduling a veterinary checkup or contacting our 24/7 triage helpline."
+      ]
+    }
+  }
+}

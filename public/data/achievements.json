@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ach-first-care",
+    "title": "First Care Day",
+    "icon": "Heart",
+    "description": "Completed your first interactive care activity on FurEver Care.",
+    "rarity": "Common",
+    "unlockedByDefault": true
+  },
+  {
+    "id": "ach-7-day",
+    "title": "7-Day Companion",
+    "icon": "Award",
+    "description": "Completed all 7 consecutive daily enrichment challenges.",
+    "rarity": "Legendary",
+    "unlockedByDefault": false
+  },
+  {
+    "id": "ach-grooming",
+    "title": "Grooming Champion",
+    "icon": "Scissors",
+    "description": "Followed professional clinical coat brushing & hygiene protocols.",
+    "rarity": "Rare",
+    "unlockedByDefault": true
+  },
+  {
+    "id": "ach-training",
+    "title": "Training Star",
+    "icon": "GraduationCap",
+    "description": "Mastered a positive reinforcement marker session.",
+    "rarity": "Epic",
+    "unlockedByDefault": false
+  },
+  {
+    "id": "ach-play",
+    "title": "Play Time Hero",
+    "icon": "Zap",
+    "description": "Engaged in 20 minutes of cardio agility and interactive play.",
+    "rarity": "Rare",
+    "unlockedByDefault": true
+  },
+  {
+    "id": "ach-wellness",
+    "title": "Wellness Watcher",
+    "icon": "ShieldCheck",
+    "description": "Conducted a thorough non-diagnostic head-to-tail wellness check.",
+    "rarity": "Epic",
+    "unlockedByDefault": false
+  }
+]

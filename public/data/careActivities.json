@@ -1,0 +1,216 @@
+{
+  "todayActivities": [
+    {
+      "id": "act-feed",
+      "type": "Feed",
+      "tagline": "Time for a healthy meal",
+      "title": "Nourish with Balanced Nutrition",
+      "duration": "10 min",
+      "icon": "Utensils",
+      "guide": "Serve measured portions adjusted for your companion's activity level. Add warm hydration broth for renal health.",
+      "tip": "Always clean food and water bowls with warm water to prevent microbial biofilm formation.",
+      "badge": "Daily Essential"
+    },
+    {
+      "id": "act-groom",
+      "type": "Groom",
+      "tagline": "Keep their coat fresh",
+      "title": "Gentle De-Shedding & Paw Check",
+      "duration": "15 min",
+      "icon": "Scissors",
+      "guide": "Use gentle line-brushing from shoulders backward. Inspect paw pads and interdigital webbing for debris.",
+      "tip": "Reward calmly after brushing sensitive areas like the groin, chest, and ears.",
+      "badge": "Comfort & Hygiene"
+    },
+    {
+      "id": "act-play",
+      "type": "Play",
+      "tagline": "Make time for fun",
+      "title": "Interactive Play & Agility",
+      "duration": "20 min",
+      "icon": "Gamepad2",
+      "guide": "Engage in fetch, feather teaser chase, or gentle indoor tug-of-war to stimulate joyful cardiovascular release.",
+      "tip": "Let your pet 'win' toy tugs periodically to build dopamine confidence and enthusiasm.",
+      "badge": "Cardio & Joy"
+    },
+    {
+      "id": "act-train",
+      "type": "Train",
+      "tagline": "Learn something new",
+      "title": "5-Minute Focus & Marker Training",
+      "duration": "5 min",
+      "icon": "GraduationCap",
+      "guide": "Practice 3 repetitions of a new or foundational cue (e.g. 'Touch target', 'Stay', 'Leave it') with high-value treats.",
+      "tip": "Keep micro-sessions strictly under 5 minutes to end while motivation is at its peak.",
+      "badge": "Cognitive Growth"
+    },
+    {
+      "id": "act-check",
+      "type": "Check",
+      "tagline": "Review their wellness",
+      "title": "Head-to-Tail Health Observation",
+      "duration": "3 min",
+      "icon": "HeartPulse",
+      "guide": "Check eyes for clarity, ears for redness or odor, and touch body gently to ensure zero tenderness.",
+      "tip": "Familiarity with your pet's baseline enables detecting subtle issues days before clinical symptoms appear.",
+      "badge": "Preventive Care"
+    },
+    {
+      "id": "act-relax",
+      "type": "Relax",
+      "tagline": "Give them some calm time",
+      "title": "Quiet Bonding & Soothing Massage",
+      "duration": "15 min",
+      "icon": "Sparkles",
+      "guide": "Dim evening lighting, play soft classical acoustic music, and apply long, slow circular strokes along the back.",
+      "tip": "Calm petting lowers both human and pet cortisol while boosting bonding oxytocin by over 30%.",
+      "badge": "Emotional Balance"
+    }
+  ],
+  "dailyTimeline": [
+    {
+      "id": "time-01",
+      "time": "07:30 AM",
+      "title": "Morning Awakening & Relief",
+      "category": "Morning",
+      "icon": "Sun",
+      "desc": "Fresh air greeting, outdoor relief break, and affectionate morning check-in."
+    },
+    {
+      "id": "time-02",
+      "time": "08:15 AM",
+      "title": "Breakfast & Hydration Fill",
+      "category": "Breakfast",
+      "icon": "Utensils",
+      "desc": "Wholesome morning meal with fresh filtered water and daily supplements."
+    },
+    {
+      "id": "time-03",
+      "time": "09:30 AM",
+      "title": "Morning Stroll & Sniff Safari",
+      "category": "Exercise",
+      "icon": "Compass",
+      "desc": "Brisk neighborhood walk with dedicated olfactory enrichment exploration."
+    },
+    {
+      "id": "time-04",
+      "time": "01:00 PM",
+      "title": "Midday Water & Energy Check",
+      "category": "Water Check",
+      "icon": "Droplets",
+      "desc": "Ensure ceramic fountain is full, observe midday hydration, and provide a healthy chew."
+    },
+    {
+      "id": "time-05",
+      "time": "04:30 PM",
+      "title": "Interactive Play & Enrichment",
+      "category": "Training",
+      "icon": "Zap",
+      "desc": "Food puzzle dispenser, nosework game, and basic obedience reinforcement."
+    },
+    {
+      "id": "time-06",
+      "time": "06:00 PM",
+      "title": "Coat Brushing & Dermis Check",
+      "category": "Grooming",
+      "icon": "Scissors",
+      "desc": "5-minute de-shedding routine and gentle paw pad inspection."
+    },
+    {
+      "id": "time-07",
+      "time": "07:30 PM",
+      "title": "Evening Dinner & Dental Foam",
+      "category": "Evening Meal",
+      "icon": "HeartPulse",
+      "desc": "Nutritious evening dinner followed by enzymatic dental paste application."
+    },
+    {
+      "id": "time-08",
+      "time": "09:30 PM",
+      "title": "Rest Sanctuary & Night Relaxation",
+      "category": "Relaxation",
+      "icon": "Moon",
+      "desc": "Orthopedic bed cozy settling, gentle massage, and peaceful sleep environment."
+    }
+  ],
+  "needsCategories": [
+    {
+      "id": "need-exercise",
+      "title": "Physical Exercise",
+      "icon": "Activity",
+      "badge": "Active Outing",
+      "desc": "Channel excess physical energy into healthy muscular conditioning.",
+      "activities": [
+        "20-Minute Brisk Neighborhood Hike",
+        "Backyard Fetch & Retrieve Drills",
+        "Gentle Trail Walk with Incline Changes",
+        "Lure Toy Chasing Sprint Game"
+      ]
+    },
+    {
+      "id": "need-mental",
+      "title": "Mental Stimulation",
+      "icon": "Brain",
+      "badge": "Brain Games",
+      "desc": "Prevent boredom and anxiety with cognitive problem-solving puzzles.",
+      "activities": [
+        "Frozen Kong / Lick Mat with Bone Broth",
+        "Snuffle Mat Scent & Foraging Game",
+        "Hide & Seek Treat Hunt in Living Room",
+        "3 New Target Touch Command Repetitions"
+      ]
+    },
+    {
+      "id": "need-grooming",
+      "title": "Grooming & Hygiene",
+      "icon": "Scissors",
+      "badge": "Clean Coat",
+      "desc": "Maintain healthy skin barrier, shiny fur, and clean paws.",
+      "activities": [
+        "10-Minute Line Brushing with Slicker",
+        "Gentle Ultrasonic Nail Tip Grind",
+        "Botanical Hypoallergenic Ear Cleaning",
+        "Beeswax Paw Balm Pad Moisturizing"
+      ]
+    },
+    {
+      "id": "need-attention",
+      "title": "Affection & Attention",
+      "icon": "Heart",
+      "badge": "Pure Bonding",
+      "desc": "Deepen emotional connection through undivided presence and companionship.",
+      "activities": [
+        "15-Minute Sofa Cuddle & Ear Rubs",
+        "Soothing Vocal Praise & Eye Contact",
+        "Relaxed Hand-Feeding of Special Treats",
+        "Calm Brushing Session in Sunbeam"
+      ]
+    },
+    {
+      "id": "need-nutrition",
+      "title": "Nourishment & Hydration",
+      "icon": "Utensils",
+      "badge": "Vital Diet",
+      "desc": "Optimize digestion, gut microflora, and cellular vitality.",
+      "activities": [
+        "Serve Fresh Warm Broth-Infused Kibble",
+        "Add Wild Antarctic Krill Oil Omega-3",
+        "Refill Ceramic Filtered Water Fountain",
+        "Offer Raw Freeze-Dried Liver Morsel"
+      ]
+    },
+    {
+      "id": "need-rest",
+      "title": "Rest & Sanctuary",
+      "icon": "Moon",
+      "badge": "Deep Sleep",
+      "desc": "Support nervous system recovery in a cozy, undisturbed haven.",
+      "activities": [
+        "Fluff Memory Foam Orthopedic Bed",
+        "Lower Ambient Noise & Dim Bright Lights",
+        "Play Low-Frequency Classical Pet Music",
+        "Ensure Warm, Draft-Free Bedroom Spot"
+      ]
+    }
+  ]
+}

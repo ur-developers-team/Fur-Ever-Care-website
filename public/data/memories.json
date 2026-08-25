@@ -1,0 +1,38 @@
+[
+  {
+    "id": "mem-01",
+    "petName": "Buddy",
+    "title": "The First Autumn Summit",
+    "date": "October 2025",
+    "image": "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=800&q=80",
+    "story": "Reaching the pine overlook at sunrise. Buddy stood proud in the crisp morning mist, tail wagging rhythmically as golden rays broke across the valley.",
+    "tag": "Mountain Milestone"
+  },
+  {
+    "id": "mem-02",
+    "petName": "Luna",
+    "title": "Mastering the Linen Hammock",
+    "date": "December 2025",
+    "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80",
+    "story": "After days of cautious investigation, Luna finally claimed the window perch hammock, purring so deeply the whole radiator seemed to hum with her.",
+    "tag": "Quiet Sanctuary"
+  },
+  {
+    "id": "mem-03",
+    "petName": "Milo",
+    "title": "Graduation from Puppy Manners",
+    "date": "March 2026",
+    "image": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=800&q=80",
+    "story": "Wearing his ceremonial graduation bandana with pride. Milo nailed his 60-second sit-stay in front of 12 other dogs without breaking eye contact once.",
+    "tag": "Academy Star"
+  },
+  {
+    "id": "mem-04",
+    "petName": "Teddy",
+    "title": "The Great Living Room Binky",
+    "date": "June 2026",
+    "image": "https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=800&q=80",
+    "story": "Teddy celebrated the newly unrolled wool rug with three mid-air acrobatic hops (binkies) before flopping down on his side in utter bunny bliss.",
+    "tag": "Pure Joy"
+  }
+]

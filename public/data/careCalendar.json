@@ -1,0 +1,74 @@
+[
+  {
+    "id": "cal-01",
+    "title": "Buddy's DHPP & Rabies Booster",
+    "category": "Health",
+    "date": "Sep 12, 2026",
+    "dayNumber": "12",
+    "month": "SEP",
+    "time": "09:00 AM",
+    "location": "FurEver Central Hospital Suite 1",
+    "notes": "Fast for 2 hours prior; bring previous immunization card.",
+    "status": "Upcoming"
+  },
+  {
+    "id": "cal-02",
+    "title": "Autumn Adoption Gala & Drive",
+    "category": "Events",
+    "date": "Sep 12, 2026",
+    "dayNumber": "12",
+    "month": "SEP",
+    "time": "10:00 AM – 04:00 PM",
+    "location": "Riverside Botanical Pavilion",
+    "notes": "Meet 40+ rescue companions; complimentary health screenings.",
+    "status": "Public Event"
+  },
+  {
+    "id": "cal-03",
+    "title": "Hydro-Massage & De-Shedding Grooming",
+    "category": "Grooming",
+    "date": "Sep 16, 2026",
+    "dayNumber": "16",
+    "month": "SEP",
+    "time": "02:30 PM",
+    "location": "FurEver Spa & Grooming Wing",
+    "notes": "Includes ultrasonic nail grinding and ear cleaning.",
+    "status": "Confirmed"
+  },
+  {
+    "id": "cal-04",
+    "title": "Community Free Rabies & Microchip Camp",
+    "category": "Events",
+    "date": "Sep 20, 2026",
+    "dayNumber": "20",
+    "month": "SEP",
+    "time": "08:30 AM – 01:00 PM",
+    "location": "FurEver Hospital Forecourt",
+    "notes": "Free lifetime microchip registration for local rescue pets.",
+    "status": "Public Event"
+  },
+  {
+    "id": "cal-05",
+    "title": "Orthopedic Gait Review with Dr. Vance",
+    "category": "Appointments",
+    "date": "Sep 24, 2026",
+    "dayNumber": "24",
+    "month": "SEP",
+    "time": "11:00 AM",
+    "location": "Rehab Suite A",
+    "notes": "Bi-annual stifle and hip mobility evaluation.",
+    "status": "Confirmed"
+  },
+  {
+    "id": "cal-06",
+    "title": "Monthly Broad-Spectrum Preventative Pill",
+    "category": "Health",
+    "date": "Oct 01, 2026",
+    "dayNumber": "01",
+    "month": "OCT",
+    "time": "08:00 AM (Home Routine)",
+    "location": "Home Morning Meal",
+    "notes": "Administer heartworm and tick preventative chew with breakfast.",
+    "status": "Recurring Alert"
+  }
+]

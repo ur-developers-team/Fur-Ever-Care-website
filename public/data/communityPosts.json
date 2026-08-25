@@ -1,0 +1,50 @@
+[
+  {
+    "id": "post-01",
+    "author": "Dr. Sarah Jenkins",
+    "authorRole": "Veterinary Lead",
+    "authorAvatar": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80",
+    "title": "Why Hydration Broths Are a Feline Kidney Game-Changer",
+    "category": "Care Tips",
+    "date": "2 hours ago",
+    "likes": 42,
+    "content": "Cats evolved in desert ecosystems with an inherently low thirst drive. Adding 2 tablespoons of warm unsalted bone broth to daily meals boosts renal filtration by over 35% and drastically reduces urinary crystal formation.",
+    "tags": ["FelineHealth", "KidneyCare", "Nutrition"]
+  },
+  {
+    "id": "post-02",
+    "author": "Liam & Oliver",
+    "authorRole": "Guardian Story",
+    "authorAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80",
+    "title": "How Snuffle Mats Cured Oliver's Mealtime Inhaling",
+    "category": "Training",
+    "date": "Yesterday",
+    "likes": 88,
+    "content": "Oliver used to swallow his breakfast in 22 seconds flat. Transitioning him to an interactive felt snuffle mat turned feeding into a 12-minute rewarding brain game. Zero regurgitation since!",
+    "tags": ["Enrichment", "SlowFeeding", "BorderCollie"]
+  },
+  {
+    "id": "post-03",
+    "author": "Haven Rescue Sanctuary",
+    "authorRole": "Shelter Alliance",
+    "authorAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=800&q=80",
+    "title": "The Magic of Adopting Bonded Senior Pairs",
+    "category": "Adoption Stories",
+    "date": "3 days ago",
+    "likes": 124,
+    "content": "When people ask if two senior dogs are double the work, we tell them the truth: they are half the work and quadruple the gratitude. They entertain each other, regulate each other's calm, and sleep soundly through the night.",
+    "tags": ["AdoptSeniorPets", "BondedPairs", "RescueLove"]
+  },
+  {
+    "id": "post-04",
+    "author": "Dr. Marcus Vance",
+    "authorRole": "Orthopedic Specialist",
+    "authorAvatar": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80",
+    "title": "Low-Impact Carpet Runners for Senior Arthritic Companions",
+    "category": "Wellness",
+    "date": "5 days ago",
+    "likes": 67,
+    "content": "If you have hardwood or tile flooring, placing rubber-backed washable runner rugs along main walking hallways immediately relieves stifle and spinal strain for dogs over age 8.",
+    "tags": ["SeniorMobility", "Orthopedics", "HomeErgonomics"]
+  }
+]
